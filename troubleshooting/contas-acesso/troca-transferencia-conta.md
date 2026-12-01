@@ -75,23 +75,30 @@ enviado em até 3 dias úteis.
 
 ## O que é transferido
 
-Todo o progresso da conta antiga é transferido, incluindo:
+Todo o progresso da conta antiga é transferido\*, incluindo:
 
-* Conquistas
-* Inventário
-* Enderchest
-* Experiência
-* Torneio
-* Terrenos
-* Homes
-* mcMMO
-* Tags
-* Pets
-* Efeitos
-* Vip
-* Coins
-* Cashs
-* Tops
+* Conquistas,
+* Inventário,
+* Enderchest,
+* Experiência,
+* Torneio,
+* Terrenos,
+* Homes,
+* Placas de loja,
+* Passe de batalha,
+* Playtime da temporada,
+* Pontos de Liga,
+* Clan,
+* mcMMO,
+* Tags,
+* Pets,
+* Efeitos,
+* Vip,
+* Coins,
+* Cashs,
+* Tops,
+* Pwarp (Precisa solicitar),
+* Blocos de proteção (Precisa solicitar).
 
 ## Regras importantes
 
@@ -108,5 +115,12 @@ A equipe responsável avisará no ticket quando o procedimento for concluído e 
 
 Se algum dado estiver faltando ou a transferência não estiver correta, responda no mesmo ticket informando com o máximo de detalhes o problema, e se possível apresente provas do ocorrido.
 
-## Artigos relacionados
 
+
+
+
+
+
+
+
+<sup><sub>\*A Data de registro, Correio e Marry(Casamentos) ficam na conta antiga, não sendo transferidos na transferência.<sub></sup>
