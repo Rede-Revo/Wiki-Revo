@@ -93,6 +93,7 @@ Permite todas as permissões de [#armazem](permissoes.md#armazem "mention").
 * Permite usar pederneiras.
 * Permite ordenhar vacas e cabras.
 * Permite criar placas de loja.
+* Permite assinar placas com o /assinar.
 * Permite editar suporte de armadura com o editor.
 * Permite renomear suportes de armadura com etiquetas.
 * Permite usar o transformador de moldura.
