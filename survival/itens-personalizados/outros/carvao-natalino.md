@@ -30,6 +30,10 @@ Cada 1 ponto de XP recarrega 2 itens de carga.
 
 Na Forja Natalina (/forjanatalina ou /warp natal) é possível juntar dois carvões do mesmo nível para tentar subir para o próximo nível.
 
+{% hint style="warning" %}
+A Forja Natalina é temporária e só estará disponível durante o evento natalino de 2026.
+{% endhint %}
+
 A chance inicial é de 50%. Também é possível investir coins para aumentar a chance: cada 100.000 coins investidos somam uma porcentagem que depende do nível do carvão.\
 Caso o aprimoramento falhe, um dos carvões e os coins são perdidos.
 
