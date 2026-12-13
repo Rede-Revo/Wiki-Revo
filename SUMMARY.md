@@ -70,6 +70,8 @@
     * [Botas do Saltitante](survival/itens-personalizados/vestimentas/botas-saltitante.md)
   * [Boosters](survival/itens-personalizados/boosters.md)
   * [Diversos](survival/itens-personalizados/outros/README.md)
+    * [Carvão Natalino](survival/itens-personalizados/outros/carvao-natalino.md)
+    * [Livro de Combo: Pesca](survival/itens-personalizados/outros/livro-de-combo-pesca.md)
     * [Ovo de Páscoa](survival/itens-personalizados/outros/ovo-de-pascoa-chocavel.md)
     * [Talismã de Experiência](survival/itens-personalizados/outros/talisma.md)
     * [Núcleo de Proteção](survival/itens-personalizados/outros/nucleo.md)
