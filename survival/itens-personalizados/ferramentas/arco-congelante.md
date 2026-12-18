@@ -1,6 +1,6 @@
 ---
 icon: bow-arrow
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -40,7 +40,7 @@ Ao remover os encantamentos, a função de congelamento não perderá seu efeito
 
 ## Descrição
 
-A descrição ou lore do item identifica o nível de congelamento, o jogador que recebeu e é possível validar o item.&#x20;
+A descrição ou lore do item identifica o nível de congelamento, o jogador que recebeu e é possível validar o item.
 
 🧊 Congelamento I, II ou III
 
@@ -49,8 +49,6 @@ Item especial Natal 2024
 👑 Nick do Jogador
 
 Raridade: ✦✦✦✦✦
-
-
 
 O nível exibido na primeira linha de acordo com a versão do arco, Congelamento I, Congelamento II ou Congelamento III.
 

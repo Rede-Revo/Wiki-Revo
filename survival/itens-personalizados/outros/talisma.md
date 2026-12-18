@@ -1,6 +1,6 @@
 ---
 icon: flask-gear
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -16,7 +16,7 @@ Para receber seu benefício, mantenha o Talismã equipado na mão secundária.
 
 ## Níveis
 
-O Talismã possui cinco níveis, quanto maior o nível, maior será o bonus de experiência concedido.&#x20;
+O Talismã possui cinco níveis, quanto maior o nível, maior será o bonus de experiência concedido.
 
 <table><thead><tr><th width="83">Nível</th><th width="106.3333740234375">Bônus</th><th width="133.6666259765625">Durabilidade</th><th width="181">Chance de Evolução</th></tr></thead><tbody><tr><td>I</td><td>4%</td><td>5.000</td><td>50%</td></tr><tr><td>II</td><td>8%</td><td>10.000</td><td>40%</td></tr><tr><td>III</td><td>12%</td><td>15.000</td><td>30%</td></tr><tr><td>IV</td><td>16%</td><td>20.000</td><td>20%</td></tr><tr><td>V</td><td>20%</td><td>30.000</td><td>Nível máximo</td></tr></tbody></table>
 
@@ -53,9 +53,5 @@ O bônus fornecido pelo Talismã é independente do sistema de Boosters McMMO, i
 {% hint style="info" %}
 Os talismãs de Experiência podem ser encontrados na [Caixa Divina](https://wiki.rederevo.com/survival/caixas/divina#itens).
 {% endhint %}
-
-
-
-
 
 <sup><sub>\*Exceto caso use um Núcleo de Proteção ou sistema equivalente.<sub></sup>

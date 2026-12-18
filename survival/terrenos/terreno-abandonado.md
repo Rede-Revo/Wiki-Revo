@@ -1,6 +1,6 @@
 ---
 description: Tempo inativo necessário para terrenos serem consideradas abandonadas.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -18,7 +18,7 @@ Caso encontre um terreno abandonado utilize o comando `/terreno reivindicar` par
 O custo de reivindicação é de 250 coins por bloco.
 {% endhint %}
 
-### **Exemplo:**&#x20;
+### **Exemplo:**
 
 Terreno de `1000` blocos.
 
@@ -31,16 +31,16 @@ O preço por bloco reduz em 1 coin por dia a mais de inatividade de acordo com o
 
 ### Exemplos (dias excedentes ao prazo):
 
-Terreno de `1000` blocos.&#x20;
+Terreno de `1000` blocos.
 
 * 121 dias -> Custo por bloco `$249 coins` -> `$249.000 coins`
 * 122 dias -> Custo por bloco `$248 coins` -> `$248.000 coins`
 * 123 dias -> Custo por bloco `$247 coins` -> `$247.000 coins`
 * 124 dias -> Custo por bloco `$246 coins` -> `$246.000 coins`
 * 125 dias -> Custo por bloco `$245 coins` -> `$245.000 coins`
-* 126 dias -> Custo por bloco `$244 coins`-> `$244.000 coins`&#x20;
-* ...&#x20;
-* 970 dias -> Custo por bloco `$25 coins`-> `$25.000 coins`&#x20;
+* 126 dias -> Custo por bloco `$244 coins`-> `$244.000 coins`
+* ...
+* 970 dias -> Custo por bloco `$25 coins`-> `$25.000 coins`
 
 ## Terreno Abandonado
 
@@ -75,8 +75,8 @@ Sistema válido para todos os jogadores, inclusive jogadores banidos.
 ### Requisitos
 
 * O terreno denunciado precisa ter sido criado em menos de 10 dias.
-* O terreno do denunciante precisa ter menos de 50.000 blocos.&#x20;
-* O terreno do denunciado não pode ser fruto de reivindicação, já que ao reivindicar um terreno, o prazo de criação passa a ser o do terreno anterior.&#x20;
+* O terreno do denunciante precisa ter menos de 50.000 blocos.
+* O terreno do denunciado não pode ser fruto de reivindicação, já que ao reivindicar um terreno, o prazo de criação passa a ser o do terreno anterior.
 
 ### **Motivo**
 

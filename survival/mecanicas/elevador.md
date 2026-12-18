@@ -1,6 +1,7 @@
 ---
+description: Informações essenciais sobre o sistema de elevadores do Survival.
 icon: elevator
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -20,7 +21,7 @@ Cada bloco permite uma distancia entre um ponto e outro distinta
 
 ### Criação
 
-Ao escolher o bloco da lista para cria o elevador, posicione primeiro bloco, depois no mesmo eixo y coloque o outro bloco do mesmo tipo e respeitando o limite de cada um, após fazer isso, o elevador já estará pronto para uso.&#x20;
+Ao escolher o bloco da lista para cria o elevador, posicione primeiro bloco, depois no mesmo eixo y coloque o outro bloco do mesmo tipo e respeitando o limite de cada um, após fazer isso, o elevador já estará pronto para uso.
 
 ### Múltiplos andares
 
@@ -28,11 +29,10 @@ Ao escolher o bloco da lista para cria o elevador, posicione primeiro bloco, dep
 
 ### Uso
 
-Para usar o elevador, fique em cima do bloco e pule para subir e agache para descer. Caso não funcione, verifique se os blocos estão no mesmo eixo y, se são do mesmo tipo e  se estão respeitando o limite máximo de distancia entre os pontos.&#x20;
+Para usar o elevador, fique em cima do bloco e pule para subir e agache para descer. Caso não funcione, verifique se os blocos estão no mesmo eixo y, se são do mesmo tipo e se estão respeitando o limite máximo de distancia entre os pontos.
 
 {% hint style="warning" %}
 ## Aviso
 
-Para que o elevador funcione corretamente, toda a coluna deve ser feito com blocos do mesmo material, ou seja, se o elevador foi iniciado com ametista, todos os andares seguintes deverão ser feitos exclusivamente de bloco de ametista.&#x20;
+Para que o elevador funcione corretamente, toda a coluna deve ser feito com blocos do mesmo material, ou seja, se o elevador foi iniciado com ametista, todos os andares seguintes deverão ser feitos exclusivamente de bloco de ametista.
 {% endhint %}
-

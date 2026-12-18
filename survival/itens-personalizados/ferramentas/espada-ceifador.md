@@ -1,6 +1,6 @@
 ---
 icon: sword
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -8,7 +8,7 @@ coverY: 0
 
 ## Introdução
 
-A Espada de Halloween é um item especial que surgiu na caixa de Halloween 2026 e seu diferencial é o efeito Ceifador, capaz de executar inimigos com vida baixa, além de permitir acumular almas para obter ovos invocadores de mobs.&#x20;
+A Espada de Halloween é um item especial que surgiu na caixa de Halloween 2026 e seu diferencial é o efeito Ceifador, capaz de executar inimigos com vida baixa, além de permitir acumular almas para obter ovos invocadores de mobs.
 
 ## Funcionamento
 
@@ -29,10 +29,10 @@ Essa quantidade indica apenas a quantidade máxima simultânea, não existindo l
 {% endhint %}
 
 {% hint style="info" %}
-A quantidade atual de cargas da espada pode ser visualizada no próprio nome do item, no final do nome, caso não apareça nenhum número, significa que o item não possuí carga. &#x20;
+A quantidade atual de cargas da espada pode ser visualizada no próprio nome do item, no final do nome, caso não apareça nenhum número, significa que o item não possuí carga.
 {% endhint %}
 
-É possível coletar almas dos seguintes mobs:&#x20;
+É possível coletar almas dos seguintes mobs:
 
 * Bruxa
 * Morcego
@@ -46,7 +46,7 @@ A quantidade atual de cargas da espada pode ser visualizada no próprio nome do 
 * Camelo-Cascoso
 * Piglin-Zumbificado
 * Aranha
-* Espectro&#x20;
+* Espectro
 * Pantanoso
 * Creeper
 * Enderman
@@ -59,14 +59,14 @@ Só é possível capturar alma de mobs gerados naturalmente.
 {% endhint %}
 
 {% hint style="info" %}
-Você pode recarregar sua espada com o Crânio Espectral quantas vezes você quiser e quando quiser, sempre respeitando o limite determinado pelo nível do Ceifador.&#x20;
+Você pode recarregar sua espada com o Crânio Espectral quantas vezes você quiser e quando quiser, sempre respeitando o limite determinado pelo nível do Ceifador.
 {% endhint %}
 
 ## Encantamentos
 
 Todas as espadas halloween 2026 possuem originalmente os seguintes encantamentos:
 
-<table><thead><tr><th width="177.9998779296875">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Afiação</td><td>VI ou VII</td></tr><tr><td>Durabilidade </td><td>IV ou V</td></tr><tr><td>Pilhagem</td><td>IV, V ou VI</td></tr><tr><td>Remendo</td><td>I</td></tr><tr><td>Aspecto Flamejante</td><td>III</td></tr></tbody></table>
+<table><thead><tr><th width="177.9998779296875">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Afiação</td><td>VI ou VII</td></tr><tr><td>Durabilidade</td><td>IV ou V</td></tr><tr><td>Pilhagem</td><td>IV, V ou VI</td></tr><tr><td>Remendo</td><td>I</td></tr><tr><td>Aspecto Flamejante</td><td>III</td></tr></tbody></table>
 
 As variações dos encantamentos acontecia de forma aleatória, no momento da obtenção do item.
 
@@ -93,7 +93,7 @@ Raridade: ✦✦✦✦✦
 
 A Espada Halloween foi disponibilizada durante a Caixa de Halloween de 2026, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.

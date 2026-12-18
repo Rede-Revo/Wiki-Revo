@@ -1,6 +1,6 @@
 ---
 description: Lista de benefícios de cada Rank.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -82,7 +82,7 @@ Quando maior for o VIP mais cash ele vai custar, os valores são:\
 
 |                         **Legend**                        |                    **Ultra**                    |                **Super**                |
 | :-------------------------------------------------------: | :---------------------------------------------: | :-------------------------------------: |
-|      Armadura \[Legend] `(Prot 4, Inq 3 e Remendo)`       |      Armadura \[Ultra] `(Prot 4 e Inq 3)`       |      Armadura \[Super] `(Prot 4)`       |
+|       Armadura \[Legend] `(Prot 4, Inq 3 e Remendo)`      |       Armadura \[Ultra] `(Prot 4 e Inq 3)`      |       Armadura \[Super] `(Prot 4)`      |
 |    Picareta \[Legend] `(Ef 5, Fort 3, Inq 3 e Remendo)`   |    Picareta \[Ultra] `(Ef 5, Fort 3 e Inq 3)`   |    Picareta \[Super] `(Ef 5 e Inq 3)`   |
 | Machado \[Legend] `(Ef 5, Af 5, Fort 3, Inq 3 e Remendo)` | Machado \[Ultra] `(Ef 5, Af 5, Fort 3 e Inq 3)` | Machado \[Super] `(Ef 5, Af 5 e Inq 3)` |
 |       Pá \[Legend] `(Ef 5, Fort 3, Inq 3 e Remendo)`      |       Pá \[Ultra] `(Ef 5, Fort 3 e Inq 3)`      |       Pá \[Super] `(Ef 5 e Inq 3)`      |
@@ -102,7 +102,7 @@ Quando maior for o VIP mais cash ele vai custar, os valores são:\
 
 |            **Legend**            |             **Ultra**            |            **Super**            |
 | :------------------------------: | :------------------------------: | :-----------------------------: |
-|    Armadura `(Prot 3, Inq 3)`    |   Armadura `(Prot 2 e Inq 2)`    |  Armadura `(Prot 1 e Inq 1)`    |
+|    Armadura `(Prot 3, Inq 3)`    |    Armadura `(Prot 2 e Inq 2)`   |   Armadura `(Prot 1 e Inq 1)`   |
 |          Espada `(Af 3)`         |          Espada `(Af 2)`         |         Espada `(Af 1)`         |
 |         Picareta `(Ef 3)`        |         Picareta `(Ef 2)`        |        Picareta `(Ef 1)`        |
 |         Machado `(Ef 3)`         |         Machado `(Ef 2)`         |         Machado `(Ef 1)`        |
@@ -119,5 +119,5 @@ Quando maior for o VIP mais cash ele vai custar, os valores são:\
 |     32 Cenouras douradas    |     16 Cenouras douradas    |    8 Cenouras douradas   |
 |    32 Fogos de artificio    |    16 Fogos de artificio    |   8 Fogos de artificio   |
 | 3 Maças douradas encantadas | 2 Maças douradas encantadas | 1 Maça dourada encantada |
-|       16 Maças douradas     |       8 Maças douradas      |     4 Maças douradas     |
+|      16 Maças douradas      |       8 Maças douradas      |     4 Maças douradas     |
 |  16 Frascos de experiência  |   8 Frascos de experiência  | 4 Frascos de experiência |

@@ -1,6 +1,6 @@
 ---
 icon: boot
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -20,10 +20,10 @@ O efeito das Botas de Coelho não funciona na guerra de Clãs nem na arena.
 
 ## Durabilidade
 
-As Botas de Coelho são inquebráveis, ou seja, não perdem durabilidade com o uso e nem precisam ser reparadas.&#x20;
+As Botas de Coelho são inquebráveis, ou seja, não perdem durabilidade com o uso e nem precisam ser reparadas.
 
 {% hint style="warning" %}
-O item ser inquebrável não significa que ele seja indestrutível com outros mecânicas do jogo, como cacto ou lava.&#x20;
+O item ser inquebrável não significa que ele seja indestrutível com outros mecânicas do jogo, como cacto ou lava.
 {% endhint %}
 
 ## Encantamentos
@@ -32,11 +32,11 @@ Originalmente, as Botas de Coelho não possuem encantamentos.
 
 ### Remoção de encantamentos
 
-O item pode ser passado no rebolo que não perderá o bônus de velocidade.&#x20;
+O item pode ser passado no rebolo que não perderá o bônus de velocidade.
 
 ## Descrição
 
-A descrição, também chamada de lore, apresenta uma frase temática e identifica a edição do item.&#x20;
+A descrição, também chamada de lore, apresenta uma frase temática e identifica a edição do item.
 
 Sinta o poder da corrida de uma lebre!
 

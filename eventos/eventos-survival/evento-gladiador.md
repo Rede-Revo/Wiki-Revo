@@ -1,6 +1,6 @@
 ---
 description: Todas as informações que você precisa saber sobre o evento semanal Gladiador.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -24,16 +24,11 @@ coverY: 0
    * Saia do evento a qualquer momento com `/batalha sair`.
 2. Preparação para o evento:
    * Após o evento ser fechado você será teleportado para a arena onde ocorrerá a batalha;
-   * Você terá 30 segundos para se preparar para a batalha.&#x20;
-3.  Inicio da batalha:
-
-    * Após passar o tempo de preparação será iniciado o combate todos x todos.
-
-
+   * Você terá 30 segundos para se preparar para a batalha.
+3. Inicio da batalha:
+   * Após passar o tempo de preparação será iniciado o combate todos x todos.
 
 ## » Regras Gerais
-
-
 
 #### 1. Não é permitido a formação de times.
 

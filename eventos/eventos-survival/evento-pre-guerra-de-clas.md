@@ -2,7 +2,7 @@
 description: >-
   Todas as informações que você precisa saber sobre o evento semanal Pré-Guerra
   de Clãs.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -15,7 +15,7 @@ coverY: 0
     Com fogo amigo entre os membros do clã desativado, os clãs lutarão entre si.
 * Itens definidos pela equipe; (3 armaduras de diamante (um capacete e uma bota extra), espada, machado, arco, flecha, poções de força, agilidade e invisibilidade, 64 bifes e 64 maçãs encantadas.
 
-<figure><img src="../../.gitbook/assets/image (92).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (91).png" alt=""><figcaption></figcaption></figure>
 
 * As habilidades do mcMMO serão desativadas durante o evento;
 * Borda que reduz no decorrer da batalha;\

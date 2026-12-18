@@ -3,7 +3,7 @@ description: >-
   Votar em nosso servidor não apenas ajuda a construir e manter a nossa
   comunidade, mas também oferece a oportunidade de ganhar prêmios exclusivos no
   jogo.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

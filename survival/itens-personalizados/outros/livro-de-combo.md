@@ -1,6 +1,6 @@
 ---
 icon: book-sparkles
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -12,7 +12,9 @@ O Livro de Combo é um encantamento especial que aumenta o XP de uma habilidade 
 
 Existem quatro níveis, do I ao IV. Quanto maior o nível, maior o bônus máximo.
 
-<table><thead><tr><th>Livro</th><th>Habilidade</th><th>Ferramenta</th></tr></thead><tbody><tr><td>Livro de Combo: Pesca</td><td>Pesca</td><td>Vara de pesca</td></tr></tbody></table>
+| Livro                 | Habilidade | Ferramenta    |
+| --------------------- | ---------- | ------------- |
+| Livro de Combo: Pesca | Pesca      | Vara de pesca |
 
 ## Funcionamento
 
@@ -25,7 +27,12 @@ O bônus de XP da habilidade é o bônus máximo da ferramenta multiplicado pelo
 
 ## Níveis
 
-<table><thead><tr><th>Nível</th><th>Bônus máximo (XP da habilidade)</th><th>Chance de aplicação</th><th>XP para aplicar</th><th>Soma em outro livro</th></tr></thead><tbody><tr><td>ɪ</td><td>+10%</td><td>70%</td><td>50.000 XP</td><td>+5%</td></tr><tr><td>ɪɪ</td><td>+15%</td><td>55%</td><td>100.000 XP</td><td>+10%</td></tr><tr><td>ɪɪɪ</td><td>+20%</td><td>40%</td><td>175.000 XP</td><td>+15%</td></tr><tr><td>ɪᴠ</td><td>+25%</td><td>25%</td><td>250.000 XP</td><td>+20%</td></tr></tbody></table>
+| Nível | Bônus máximo (XP da habilidade) | Chance de aplicação | XP para aplicar | Soma em outro livro |
+| ----- | ------------------------------- | ------------------- | --------------- | ------------------- |
+| ɪ     | +10%                            | 70%                 | 50.000 XP       | +5%                 |
+| ɪɪ    | +15%                            | 55%                 | 100.000 XP      | +10%                |
+| ɪɪɪ   | +20%                            | 40%                 | 175.000 XP      | +15%                |
+| ɪᴠ    | +25%                            | 25%                 | 250.000 XP      | +20%                |
 
 ## Aplicando o livro
 
@@ -38,7 +45,12 @@ Ao aplicar, a chance de aplicação do livro é sorteada. Caso falhe, o livro se
 
 É possível usar outros Livros de Combo da mesma habilidade para aumentar a chance de aplicação do seu livro. Cada livro usado soma uma porcentagem de acordo com o nível dele, até o máximo de 100%.
 
-<table><thead><tr><th>Livro principal</th><th>Para chegar a 100%</th></tr></thead><tbody><tr><td>ɪ (70%)</td><td>6 livros ɪ, ou 3 livros ɪɪ, ou 2 livros ɪɪɪ, ou 2 livros ɪᴠ</td></tr><tr><td>ɪɪ (55%)</td><td>9 livros ɪ, ou 5 livros ɪɪ, ou 3 livros ɪɪɪ, ou 3 livros ɪᴠ</td></tr><tr><td>ɪɪɪ (40%)</td><td>12 livros ɪ, ou 6 livros ɪɪ, ou 4 livros ɪɪɪ, ou 3 livros ɪᴠ</td></tr><tr><td>ɪᴠ (25%)</td><td>15 livros ɪ, ou 8 livros ɪɪ, ou 5 livros ɪɪɪ, ou 4 livros ɪᴠ</td></tr></tbody></table>
+| Livro principal | Para chegar a 100%                                           |
+| --------------- | ------------------------------------------------------------ |
+| ɪ (70%)         | 6 livros ɪ, ou 3 livros ɪɪ, ou 2 livros ɪɪɪ, ou 2 livros ɪᴠ  |
+| ɪɪ (55%)        | 9 livros ɪ, ou 5 livros ɪɪ, ou 3 livros ɪɪɪ, ou 3 livros ɪᴠ  |
+| ɪɪɪ (40%)       | 12 livros ɪ, ou 6 livros ɪɪ, ou 4 livros ɪɪɪ, ou 3 livros ɪᴠ |
+| ɪᴠ (25%)        | 15 livros ɪ, ou 8 livros ɪɪ, ou 5 livros ɪɪɪ, ou 4 livros ɪᴠ |
 
 Também é possível misturar livros de níveis diferentes.
 
@@ -46,6 +58,11 @@ Também é possível misturar livros de níveis diferentes.
 
 O Livro de Combo: Pesca pode ser obtido de brinde junto com a Vara de Pesca Natalina, na Caixa Natalina de 2026, com o nível sorteado:
 
-<table><thead><tr><th>Nível</th><th>Chance</th></tr></thead><tbody><tr><td>ɪ</td><td>50%</td></tr><tr><td>ɪɪ</td><td>30%</td></tr><tr><td>ɪɪɪ</td><td>15%</td></tr><tr><td>ɪᴠ</td><td>5%</td></tr></tbody></table>
+| Nível | Chance |
+| ----- | ------ |
+| ɪ     | 50%    |
+| ɪɪ    | 30%    |
+| ɪɪɪ   | 15%    |
+| ɪᴠ    | 5%     |
 
 O Livro de Combo: Pesca de nível ɪ também pode ser comprado na Loja Natalina (/biscoitos), por 15 biscoitos e 7.500.000 de coins.

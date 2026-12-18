@@ -1,6 +1,6 @@
 ---
 description: Aumente o dano causado por arcos e bestas.
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

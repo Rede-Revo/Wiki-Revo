@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Passe de Batalha do survival.
 icon: hammer-war
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -11,12 +11,12 @@ coverY: 0
 
 Cada Passe oferece tags referente a temporada em andamento, o jogador pode cumprir as missões e resgatar as tags\* até o fim da temporada, após o encerramento, não é mais possível resgatar as tags.
 
-Ao resgatar uma tag do Passe de Batalha, a tag é ativada no mesmo momento na conta do jogador, não sendo possível obter o item ativável da tag, após o resgate da tag, ela permanecerá na conta conta permanentemente.&#x20;
+Ao resgatar uma tag do Passe de Batalha, a tag é ativada no mesmo momento na conta do jogador, não sendo possível obter o item ativável da tag, após o resgate da tag, ela permanecerá na conta conta permanentemente.
 
 {% hint style="info" %}
 Algumas tags precisam do Passe de Batalha premium, que pode ser adquirido no /cash shop.
 
-Mesmo adquirindo o Passe premium ainda é necessário realizar as missões para subir de categoria.&#x20;
+Mesmo adquirindo o Passe premium ainda é necessário realizar as missões para subir de categoria.
 {% endhint %}
 
 {% hint style="info" %}

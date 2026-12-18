@@ -1,6 +1,6 @@
 ---
 icon: pickaxe
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -57,7 +57,7 @@ Quando a durabilidade do item chegar em 0 pontos, o item será automaticamente q
 {% endhint %}
 
 {% hint style="info" %}
-A picareta nível 5 não possui outra evolução, por isso, seus 1.000 usos representam sua durabilidade final.&#x20;
+A picareta nível 5 não possui outra evolução, por isso, seus 1.000 usos representam sua durabilidade final.
 {% endhint %}
 
 ## Encantamentos
@@ -84,4 +84,3 @@ Em breve...
 {% hint style="info" %}
 A Picareta Ametista pode ser encontrada na [Caixa Divina](https://wiki.rederevo.com/survival/caixas/divina#itens).
 {% endhint %}
-

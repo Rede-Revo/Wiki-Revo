@@ -1,6 +1,6 @@
 ---
 description: Encontre tesouros com esta habilidade!
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -8,7 +8,7 @@ coverY: 0
 
 Hylian Luck dá uma pequena chance de obter itens especiais quando certos blocos são quebrados com uma espada. Os blocos que são afetados por esta habilidade são:
 
-* Grama&#x20;
+* Grama
 * Mudas
 * Arbustos
 * Flores

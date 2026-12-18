@@ -2,7 +2,7 @@
 description: >-
   Alguns jogadores podem enfrentar algumas vezes problemas com a conexão em
   nosso servidor, então fizemos esse pequeno guia com algumas possíveis soluções
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -21,7 +21,7 @@ Aprenda a limpar o cache DNS:
 
 #### **Microsoft Windows**
 
-1. Pressione as teclas **Windows+R** juntas ou clique com o botão direito no menu **Iniciar** do Windows e então pressione **Executar**. Digite **cmd** para abrir o console do **Prompt de Comando** do Windows.  Se você ainda não tem privilégios de administrador, rode o **cmd** ao apertar **Ctrl + Shift + Enter**.
+1. Pressione as teclas **Windows+R** juntas ou clique com o botão direito no menu **Iniciar** do Windows e então pressione **Executar**. Digite **cmd** para abrir o console do **Prompt de Comando** do Windows. Se você ainda não tem privilégios de administrador, rode o **cmd** ao apertar **Ctrl + Shift + Enter**.
 2. Digite **ipconfig/flushdns** no prompt de comando e aperte enter. Esse comando vai limpar os arquivos de cache DNS do seu computador e redefinir o cache de resolução DNS.
 3. Se o processo foi bem-sucedido, você deverá ver a seguinte mensagem de confirmação:
 
@@ -105,6 +105,6 @@ Os passos para executar o flush do DNS no Mac OS X são simples, mas você preci
 
 Tenta deixar sua rota mais limpa com o servidor utilizando o aplicativo da Cloudflare [https://1.1.1.1/](https://1.1.1.1/)
 
-&#x20;                                                 ![](<../.gitbook/assets/image (1) (1) (2) (1) (1).png>)
+![](<../.gitbook/assets/image (1) (1) (2) (1) (1).png>)
 
 #### E se mesmo assim não resolver então é algum problema com a sua conexão

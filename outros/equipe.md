@@ -1,12 +1,12 @@
 ---
 description: Lista com cargos e funções da equipe do servidor.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: /broken/files/6jvb0IAdExu3UWJYzKpN
 coverY: 0
 ---
 
 # 👑 Equipe
 
-## &#x20;<mark style="color:yellow;">Diretor</mark>
+## <mark style="color:yellow;">Diretor</mark>
 
 **Dirige**, **planeja**, **organiza** e controla as atividades de diversas áreas, fixando políticas de gestão dos recursos financeiros, administrativos, estruturação, racionalização, e adequação dos serviços diversos. Desenvolve planejamento estratégico, identifica oportunidades, avalia a viabilidade e faz recomendações sobre novos investimentos ou desenvolvimento de novos negócios.
 
@@ -21,8 +21,8 @@ coverY: 0
 
 #### Lista de Diretores
 
-* <img src="../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1).png" alt="" data-size="line">  <mark style="color:yellow;">**Nevisk**</mark>**&#x20; (data de entrada: 21/05/2021)**
-* <img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt="" data-size="line">  <mark style="color:yellow;">**SOekd**</mark>**&#x20;(data de entrada: 08/09/2025)**
+* <img src="../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1).png" alt="" data-size="line"> <mark style="color:yellow;">**Nevisk**</mark>**&#x20;(data de entrada: 21/05/2021)**
+* <img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt="" data-size="line"> <mark style="color:yellow;">**SOekd**</mark>**&#x20;(data de entrada: 08/09/2025)**
 
 ## <img src="../.gitbook/assets/image (11) (1) (2) (1).png" alt="" data-size="line"> <mark style="color:blue;">Gerente</mark>
 
@@ -33,15 +33,14 @@ O cargo de **gerente** tem muita relevância e sempre possui muitas responsabili
 * [x] Tirar dúvidas de jogadores realizadas por tickets ou chat;
 * [x] Realização de eventos, como os eventos de construção;
 * [x] Contratar novos membros para a equipe;
-* [x] Organização geral nos servidores.&#x20;
+* [x] Organização geral nos servidores.
 
 #### Lista de Gerentes
 
 * <img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt="" data-size="line">  <mark style="color:blue;">**julgzin**</mark>**&#x20;(data de entrada: 15/10/2021)**
-* <img src="../.gitbook/assets/image (3) (1) (1).png" alt="" data-size="line">  <mark style="color:blue;">**Felipesfera**</mark>**&#x20;(data de entrada: 13/09/2022)**
-* <img src="../.gitbook/assets/image (4) (1).png" alt="" data-size="line"> <mark style="color:blue;">**\_RezentXz**</mark>**&#x20;(data de entrada: 27/06/2025)**
+* <img src="/broken/files/ZtFNyLVafVx4ZYbEblVL" alt="" data-size="line"> <mark style="color:blue;">**\_RezentXz**</mark>**&#x20;(data de entrada: 27/06/2025)**
 * <img src="../.gitbook/assets/image (10) (1).png" alt="" data-size="line"> <mark style="color:blue;">**AndreLasOliveira**</mark> **(data de entrada: 26/10/2026)**
-* <img src="../.gitbook/assets/image (121).png" alt="" data-size="line"> <mark style="color:blue;">**crashzada**</mark> **(data de entrada: 26/10/2026)**
+* <img src="/broken/files/eiNTSUyQK1YJM6CPCOtw" alt="" data-size="line"> <mark style="color:blue;">**crashzada**</mark> **(data de entrada: 26/10/2026)**
 
 ## <img src="../.gitbook/assets/image (18) (2).png" alt="" data-size="line"> <mark style="color:purple;">Desenvolvedor(a)</mark>
 
@@ -56,8 +55,6 @@ O **desenvolvedor** é o profissional que desenvolve _plugins e os demais sistem
 
 * <img src="../.gitbook/assets/image (6) (1).png" alt="" data-size="line"> <mark style="color:purple;">**xMattNice\_**</mark>**&#x20;(data de entrada: 13/04/2022)**
 * <img src="../.gitbook/assets/image (7) (1).png" alt="" data-size="line"> <mark style="color:purple;">**yxork**</mark>**&#x20;(data de entrada: 27/06/2025)**
-
-
 
 ## ​<img src="../.gitbook/assets/tecnico.png" alt="" data-size="line"> <mark style="color:orange;">Técnico(a)</mark> <a href="#desenvolvedor" id="desenvolvedor"></a>
 
@@ -90,10 +87,9 @@ Manter e reparar equipamentos tecnológicos, orientar e coordenar o sistema de s
 * <img src="../.gitbook/assets/image (9) (1).png" alt="" data-size="line"> <mark style="color:red;">**Beazika\_**</mark>**&#x20;** **(data de entrada: 13/09/2022)**
 * <img src="../.gitbook/assets/image (1) (1) (1).png" alt="" data-size="line"> <mark style="color:red;">**ManoBrelson**</mark>**&#x20;(data de entrada: 11/06/2024)**
 * <img src="../.gitbook/assets/image (12) (1).png" alt="" data-size="line"> <mark style="color:red;">**uGuiKz**</mark>**&#x20;(data de entrada: 12/11/2025)**
-* <img src="../.gitbook/assets/image (119).png" alt="" data-size="line"> <mark style="color:red;">**nicktryky**</mark>**&#x20;(data de entrada: 27/05/2026)**
+* <img src="/broken/files/1m778z5PI26m8Pumba4P" alt="" data-size="line"> <mark style="color:red;">**nicktryky**</mark>**&#x20;(data de entrada: 27/05/2026)**
 * <img src="../.gitbook/assets/FelipinhoProMAX.png" alt="" data-size="line"> <mark style="color:red;">**Felipe\_13HD**</mark> **(data de entrada: 15/10/2026)**
-
-
+* <img src="https://raw.githubusercontent.com/Rede-Revo/Wiki-Revo/refs/heads/master/.gitbook/assets/image%20(11)%20(1).png" alt="" data-size="line"> <mark style="color:red;">**Andre12768**</mark> **(data de entrada: 06/12/2026)**
 
 ## <img src="../.gitbook/assets/image (5) (1) (1) (2).png" alt="" data-size="line"> <mark style="color:green;">Moderador</mark>
 
@@ -107,8 +103,6 @@ A equipe de moderação está encarregada de conservar um ambiente amigável. Os
 * [x] Trabalho de prevenção junto aos jogadores, conscientizando-os sobre os riscos que correm ao desrespeitar as [regras](../regras/).
 
 #### Lista de Moderadores
-
-* <img src="https://raw.githubusercontent.com/Rede-Revo/Wiki-Revo/refs/heads/master/.gitbook/assets/image%20(11)%20(1).png" alt="" data-size="line"> <mark style="color:green;">**Andre12768**</mark>**&#x20;(data de entrada: 03/11/2026)**
 
 ## <img src="../.gitbook/assets/image (9) (1) (2) (1).png" alt="" data-size="line"> <mark style="color:green;">Moderador GC</mark>
 
@@ -139,7 +133,7 @@ O **Ajudante** é o responsável pelo auxílio imediato em diversas funções e 
 * [x] Moderar o chat dos servidores e discord;
 * [x] Trabalho de prevenção junto aos jogadores, conscientizando-os sobre os riscos que correm ao desrespeitar as [regras](../regras/).
 
-## <img src="../.gitbook/assets/image (13) (1) (2) (1) (1).png" alt="" data-size="line"> <mark style="color:green;">Aprendiz</mark>
+## <img src="../.gitbook/assets/image (19) (1) (1) (1).png" alt="" data-size="line"> <mark style="color:green;">Aprendiz</mark>
 
 O **Aprendiz** é um cargo em treinamento para ingressar na equipe do servidor, além de garantir o suporte necessário esclarecendo todas as dúvidas dos jogadores.
 

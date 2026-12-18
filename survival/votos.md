@@ -1,11 +1,11 @@
 ---
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
 # 🔑 Votos
 
-Cada voto rende uma  **Chave Misteriosa** e um **VotePoint**. Use as chaves para abrir caixas no **Caixas** e ganhar dinheiro ou itens. Já os **VotePoints** podem ser utilizados no [/voteshop](votos/voteshop.md) para obter mais recompensas por votar!
+Cada voto rende uma **Chave Misteriosa** e um **VotePoint**. Use as chaves para abrir caixas no **Caixas** e ganhar dinheiro ou itens. Já os **VotePoints** podem ser utilizados no [/voteshop](votos/voteshop.md) para obter mais recompensas por votar!
 
 Com **75 votos** a pinhata aparece no spawn, liberando eventos e recompensas. Participe e aproveite!
 

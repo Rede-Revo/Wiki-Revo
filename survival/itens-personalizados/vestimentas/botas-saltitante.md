@@ -1,6 +1,6 @@
 ---
 icon: boot
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -30,7 +30,7 @@ Apesar do item ser uma bota de couro, as Botas do Saltitante fornecem 3 pontos d
 
 ## Encantamentos
 
-Por padrão, as Botas do Saltitante não possuem nenhum encantamento, entretanto, o jogador pode adicionar encantamentos normalmente no item.&#x20;
+Por padrão, as Botas do Saltitante não possuem nenhum encantamento, entretanto, o jogador pode adicionar encantamentos normalmente no item.
 
 Todos encantamentos possíveis de serem adicionados em uma bota de couro é possível adicionar nas Botas do Saltitante.
 
@@ -38,9 +38,8 @@ Todos encantamentos possíveis de serem adicionados em uma bota de couro é poss
 
 As Botas do Saltitante foram disponibilizadas durante a Caixa de Páscoa de 2026, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.
 {% endhint %}
-

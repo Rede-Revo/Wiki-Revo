@@ -3,7 +3,7 @@ description: >-
   O descumprimento de regras resultará em Punição, então para uma melhor
   jogabilidade leia e respeite as mesmas, está seção é aplicável a ações feitas
   na jogabilidade do servidor.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -227,7 +227,7 @@ Você pode visualizar a lista de mods permitidos clicando [aqui](mods-e-clients-
 | 3          | Banimento de 45 dias |
 | 4          | Banimento permanente |
 
-## Regra 19 - Uso irregular da TAG ''Mito''  <a href="#id-01" id="id-01"></a>
+## Regra 19 - Uso irregular da TAG ''Mito'' <a href="#id-01" id="id-01"></a>
 
 Pra que seja considerado realmente um MITO e a TAG não perca seu valor ela só pode ser adquirida apenas em algumas situações. Comercializar ou arquivar em conta secundária esta TAG resultará em punição. Saiba mais sobre a TAG: [Clique aqui!](../survival/mito.md)
 

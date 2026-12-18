@@ -1,6 +1,6 @@
 ---
 icon: rocket-launch
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -18,7 +18,7 @@ Você pode consultar seus boosters ativos usando o comando <kbd>/boosts</kbd>.
 
 Os Boosters de Experiência aumentam temporariamente a quantidade de experiência recebida nas habilidades do McMMO.
 
-Existem quatro versões comuns.&#x20;
+Existem quatro versões comuns.
 
 <table><thead><tr><th width="287.666748046875">Booster</th><th width="130">Bônus</th><th width="167.66650390625">Duração</th></tr></thead><tbody><tr><td>Booster de Experiência Pequeno</td><td>50%</td><td>1 hora</td></tr><tr><td>Booster de Experiência Médio</td><td>75%</td><td>1 hora</td></tr><tr><td>Booster de Experiência Grande</td><td>100%</td><td>1 hora</td></tr><tr><td>Bênção Dracônica (mcMMO)</td><td>125%</td><td>1 hora</td></tr></tbody></table>
 
@@ -53,8 +53,8 @@ Ele possui uma duração de 7 dias e reduz 33% o tempo de espera para recarga da
 Enquanto já tiver um Booster de Cooldown ativo, não será possível ativar outro do mesmo tipo.
 
 {% hint style="info" %}
-Alguns VIPs já possuem benefícios relacionados ao cooldown de recarga do McMMO como parte das suas vantagens. Nesses casos, a ativação do booster não será permitida, já que o jogador já terá o tipo do booster ativo. \
-Consulte a página de [VIPs](https://wiki.rederevo.com/survival/cash/vips#mcmmo)  para mais informações.&#x20;
+Alguns VIPs já possuem benefícios relacionados ao cooldown de recarga do McMMO como parte das suas vantagens. Nesses casos, a ativação do booster não será permitida, já que o jogador já terá o tipo do booster ativo.\
+Consulte a página de [VIPs](https://wiki.rederevo.com/survival/cash/vips#mcmmo) para mais informações.
 {% endhint %}
 
 ## Booster de Sorte — McMMO
@@ -66,8 +66,8 @@ Ele possui uma duração de 7 dias e aumenta 33% a chance de ativação.
 Enquanto já tiver um Booster de Sorte ativo, não será possível ativar outro do mesmo tipo.
 
 {% hint style="info" %}
-Alguns VIPs já possuem benefícios relacionados a esse como parte das suas vantagens. Nesses casos, a ativação do booster de sorte não será permitida, já que o jogador já terá o tipo do booster ativo. \
-Consulte a página de [VIPs](https://wiki.rederevo.com/survival/cash/vips#mcmmo)  para mais informações.&#x20;
+Alguns VIPs já possuem benefícios relacionados a esse como parte das suas vantagens. Nesses casos, a ativação do booster de sorte não será permitida, já que o jogador já terá o tipo do booster ativo.\
+Consulte a página de [VIPs](https://wiki.rederevo.com/survival/cash/vips#mcmmo) para mais informações.
 {% endhint %}
 
 ## Boosters de Vendas

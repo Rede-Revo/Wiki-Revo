@@ -1,7 +1,7 @@
 ---
 description: Lista com todas as caixas temáticas que já passaram pelo Survival.
 icon: box
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: /broken/files/6jvb0IAdExu3UWJYzKpN
 coverY: 0
 ---
 
@@ -14,13 +14,45 @@ Nessas caixas, é possível encontrar tags, cosméticos, pets, ferramentas e out
 
 ## Listagem
 
+<details open>
+
+<summary><strong>Natal</strong> <strong>2026</strong></summary>
+
+## Recompensas
+
+A caixa Natalina 2025 ficará disponível de 13/12/2026 até 31/12/2026
+
+## Tags
+
+<table><thead><tr><th width="264">Tag</th><th>Visualização da tag</th></tr></thead><tbody><tr><td>2027</td><td><img src="../../.gitbook/assets/tag_2027.png" alt="[2027]"></td></tr><tr><td>Estrela guia</td><td><img src="../../.gitbook/assets/tag_Estrela Guia.png" alt="[Estrela guia]"></td></tr><tr><td>Floquinho</td><td><img src="../../.gitbook/assets/tag_Floquinho.png" alt="[Floquinho]"></td></tr><tr><td>Gélida</td><td><img src="../../.gitbook/assets/tag_Gelida.png" alt="[Gélida]"></td></tr><tr><td>Gélido</td><td><img src="../../.gitbook/assets/tag_Gelido.png" alt="[Gélido]"></td></tr><tr><td>Gengibre</td><td><img src="../../.gitbook/assets/tag_Gengibre.png" alt="[Gengibre]"></td></tr><tr><td>Polo Norte</td><td><img src="../../.gitbook/assets/tag_Polo Norte.png" alt="[Polo Norte]"></td></tr><tr><td>Quebra-nozes</td><td><img src="../../.gitbook/assets/tag_QuebraNozes.png" alt="[Quebra-Nozes]"></td></tr><tr><td>Rabanada</td><td><img src="../../.gitbook/assets/tag_Rabanada.png" alt="[Rabanada]"></td></tr><tr><td>Trenó</td><td><img src="../../.gitbook/assets/tag_Treno.png" alt="Trenó"></td></tr></tbody></table>
+
+## Cosméticos
+
+| Cosmético          | Visualização |
+| ------------------ | ------------ |
+| Globo de Neve      | EM BREVE...  |
+| Cadeira de balanço | EM BREVE...  |
+| Chapéu natalino    | EM BREVE...  |
+
+## Pets
+
+Na caixa natalina 2026, foi possível obter o pet Raposa.
+
+## Recompensas especiais
+
+Carvão Natalino: Permite usar como combustível em fornalha, fazendo a queima ocorrer muito mais rápida. [carvao-natalino.md](../itens-personalizados/outros/carvao-natalino.md "mention")
+
+Benção Natalina: Ao usar o jogador receberá um bônus de 150% por uma hora. [#boosters-especiais](../itens-personalizados/boosters.md#boosters-especiais "mention")
+
+</details>
+
 <details>
 
 <summary><strong>Halloween</strong> <strong>2026</strong></summary>
 
 ## Recompensas <a href="#halloween2026" id="halloween2026"></a>
 
-A caixa Halloween 2026 ficou disponível de 14/10/2026  até 31/10/2026.
+A caixa Halloween 2026 ficou disponível de 14/10/2026 até 31/10/2026.
 
 ## Tags
 
@@ -548,9 +580,9 @@ Na caixa páscoa 2022, foi possível obter o pet Coelho.
 
 ## Recompensas especiais
 
-Dádiva do Coelho da Páscoa: Um livro encantado com Peso-pena V.&#x20;
+Dádiva do Coelho da Páscoa: Um livro encantado com Peso-pena V.
 
-A Páscoa Chegou: Invoca uma família de coelhos no seu local atual.&#x20;
+A Páscoa Chegou: Invoca uma família de coelhos no seu local atual.
 
 Botas de Coelho: Aumenta a velocidade do jogador em aproximadamente 2x.
 
@@ -607,6 +639,3 @@ A caixa Halloween 2021 ficou disponível de 24/10/2021 até 31/10/2021.
 Na caixa Halloween 2021, foi possível obter o pet Bruxa.
 
 </details>
-
-
-

@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Páscoa do survival.
 icon: rabbit
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -11,7 +11,7 @@ coverY: 0
 
 A categoria Páscoa conta com 29 tags obtidas durante as caixas Páscoa ao longo dos anos.
 
-Todas as tags da categoria Páscoa são permanentes, os períodos listados nesta página representa apenas o tempo que ficaram disponíveis para obtenção por parte dos jogadores.&#x20;
+Todas as tags da categoria Páscoa são permanentes, os períodos listados nesta página representa apenas o tempo que ficaram disponíveis para obtenção por parte dos jogadores.
 
 ## Listagem
 
@@ -20,4 +20,3 @@ Todas as tags da categoria Páscoa são permanentes, os períodos listados nesta
 #### Legenda Período
 
 <table><thead><tr><th width="147">Edição</th><th width="119">Início</th><th width="126">Encerramento</th><th>Caixa</th></tr></thead><tbody><tr><td>Páscoa 2026</td><td>04/04/2026</td><td>19/04/2026</td><td><a data-mention href="../../caixas/tematicas.md#pascoa-2026">#pascoa-2026</a></td></tr><tr><td>Páscoa 2025</td><td>06/04/2025</td><td>27/04/2025</td><td><a data-mention href="../../caixas/tematicas.md#pascoa-2025">#pascoa-2025</a></td></tr><tr><td>Páscoa 2024</td><td>22/03/2024</td><td>31/03/2024</td><td><a data-mention href="../../caixas/tematicas.md#pascoa-2024">#pascoa-2024</a></td></tr><tr><td>Páscoa 2023</td><td>04/04/2023</td><td>14/04/2023</td><td><a data-mention href="../../caixas/tematicas.md#pascoa-2023">#pascoa-2023</a></td></tr><tr><td>Páscoa 2022</td><td>10/04/2022</td><td>18/04/2022</td><td><a data-mention href="../../caixas/tematicas.md#pascoa-2022">#pascoa-2022</a></td></tr></tbody></table>
-

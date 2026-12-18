@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Torneios do survival.
 icon: shuttlecock
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -24,5 +24,5 @@ A visualização da tag pode ser consultada diretamente pelo /tags, em breve est
 {% endhint %}
 
 {% hint style="info" %}
-Todas as tags desta categoria Torneios são permanentes.&#x20;
+Todas as tags desta categoria Torneios são permanentes.
 {% endhint %}

@@ -1,6 +1,6 @@
 ---
 icon: square-o
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -48,4 +48,3 @@ Esse item não pode ser reparado.
 {% hint style="info" %}
 O Transformador de molduras pode ser encontrado na [Caixa Divina](https://wiki.rederevo.com/survival/caixas/divina#itens).
 {% endhint %}
-

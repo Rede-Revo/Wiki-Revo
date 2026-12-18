@@ -1,6 +1,6 @@
 ---
 icon: user-bounty-hunter
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -14,7 +14,7 @@ O Editor de Suporte de Armadura é uma ferramenta interativa que permite persona
 
 ### Funções
 
-Ao pegar o item e interagir com ele sem mirar em um suporte de armadura, abrirá um menu onde será possível configurar várias coisas, como, rotação de cabeça, corpo, braço e pernas, girar em seu próprio eixo, exibir ou ocultar braços e base, modificar o tamanho, posição e brilho, bloquear a capacidade de equipar e retirar itens do suporte de armadura, além de ser possível resetar todas as alterações realizadas.&#x20;
+Ao pegar o item e interagir com ele sem mirar em um suporte de armadura, abrirá um menu onde será possível configurar várias coisas, como, rotação de cabeça, corpo, braço e pernas, girar em seu próprio eixo, exibir ou ocultar braços e base, modificar o tamanho, posição e brilho, bloquear a capacidade de equipar e retirar itens do suporte de armadura, além de ser possível resetar todas as alterações realizadas.
 
 ### Uso
 
@@ -36,5 +36,5 @@ Item com uso exclusivo para jogadores com VIP ativo.
 É possível nomear os suportes aplicando etiquetas diretamente neles, sendo possível aplicar todas as cores e efeitos do /cores.
 
 {% hint style="info" %}
-Para nomear ou renomear um suporte de armadura não é necessário possuir vip ativo.&#x20;
+Para nomear ou renomear um suporte de armadura não é necessário possuir vip ativo.
 {% endhint %}

@@ -1,6 +1,6 @@
 ---
 description: Aprimore suas escavações com a habilidade de escavação!
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -8,7 +8,7 @@ coverY: 0
 
 ![](../../../../.gitbook/assets/ExcavationSkill.webp)
 
-**Escavação** é uma habilidade baseada na quebra de blocos escaváveis.&#x20;
+**Escavação** é uma habilidade baseada na quebra de blocos escaváveis.
 
 ## Habilidades
 
@@ -26,7 +26,7 @@ coverY: 0
 
 **Materiais compatíveis logo abaixo junto da tabela de XP de cada bloco.**
 
-## &#x20;Tabela de EXP ganho
+## Tabela de EXP ganho
 
 | Bloco                       | Valor |
 | --------------------------- | ----- |

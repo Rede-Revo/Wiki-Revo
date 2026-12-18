@@ -1,6 +1,6 @@
 ---
 description: Aprimore sua pesca com a habilidade de Pescaria!
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -29,8 +29,6 @@ coverY: 0
 {% content-ref url="cacador-magico.md" %}
 [cacador-magico.md](cacador-magico.md)
 {% endcontent-ref %}
-
-
 
 ## » Técnicas
 

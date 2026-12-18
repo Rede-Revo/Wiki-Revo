@@ -1,6 +1,7 @@
 ---
+description: Lista com todos os limites do Survival.
 icon: octagon-minus
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -40,7 +41,7 @@ Cada item possui sua própria contagem, por exemplo, o limite de comparadores de
 
 ### Carrinho de Mina com Funil
 
-O carrinho de mina com funil funciona de forma um pouco diferente dos demais itens de redstone.&#x20;
+O carrinho de mina com funil funciona de forma um pouco diferente dos demais itens de redstone.
 
 <table><thead><tr><th width="247">Item</th><th>Limite</th></tr></thead><tbody><tr><td>Carrinho de Mina com Funil</td><td>4 carrinhos de mina com funil em um raio de 16 blocos</td></tr></tbody></table>
 
@@ -51,4 +52,3 @@ Diferente dos demais limites desta página, o limite dos carrinhos com funil é 
 {% hint style="warning" %}
 Quando um carrinho de mina com funil é removido pelo sistema de limites, os itens dentro dele são dropados no local que aconteceu a remoção.
 {% endhint %}
-

@@ -1,6 +1,6 @@
 ---
 icon: gift
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -8,13 +8,13 @@ coverY: 0
 
 ## Introdução
 
-Alguns itens especiais concedem temporariamente um benefício conjunto de aumento no valor das vendas e desconto nas compras realizadas na loja do servidor.&#x20;
+Alguns itens especiais concedem temporariamente um benefício conjunto de aumento no valor das vendas e desconto nas compras realizadas na loja do servidor.
 
 Por mais que esses itens possuam aparência e temas diferentes, esses itens compartilham o mesmo efeito e sua duração pode ser acumulada.
 
 ## Benefícios
 
-Enquanto o efeito estiver ativo, o jogador receberá 5% de bônus nas vendas para  a loja e 5% de desconto nas compras na loja.&#x20;
+Enquanto o efeito estiver ativo, o jogador receberá 5% de bônus nas vendas para a loja e 5% de desconto nas compras na loja.
 
 Cada item utilizado adiciona 30 dias à duração do benefício.
 
@@ -24,7 +24,7 @@ A duração dos diferentes itens desse sistema é compartilhada, isso significa 
 
 Por exemplo, se você tiver 20 dias restantes e utilizar outro item que entrega esse benefício, passará a ficar com 50 dias restantes.
 
-Isso também acontece entre itens comemorativos diferentes, desde que entreguem a mesma porcentagem de benefícios.&#x20;
+Isso também acontece entre itens comemorativos diferentes, desde que entreguem a mesma porcentagem de benefícios.
 
 ## Itens
 
@@ -46,7 +46,7 @@ Os diferentes benefício são aplicados conforme a mecânica de cada sistema e n
 
 Esses itens especiais são de disponibilidade limitada, normalmente relacionados a eventos ou datas comemorativas.
 
-Após o encerramento da disponibilidade do item, eles não podem mais ser obtidos pelo servidor, mas ainda poderão ser negociados entre os jogadores.&#x20;
+Após o encerramento da disponibilidade do item, eles não podem mais ser obtidos pelo servidor, mas ainda poderão ser negociados entre os jogadores.
 
 Novos itens com o mesmo benefício poderão ser disponibilizados futuramente.
 

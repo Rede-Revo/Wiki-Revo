@@ -2,7 +2,7 @@
 description: >-
   Tutorial sobre o sistema de terrenos do servidor. Saiba como criar, expandir,
   compartilhar permissões, criar sub proteções e abandonar proteções.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -17,7 +17,7 @@ Tempo para expirar o terreno por tempo offline de acordo com o tamanho do terren
 {% hint style="warning" %}
 ## ATENÇÃO
 
-Atualmente é necessário acessar o mesmo mundo que o terreno está para resetar a contagem de dias offline.&#x20;
+Atualmente é necessário acessar o mesmo mundo que o terreno está para resetar a contagem de dias offline.
 {% endhint %}
 
 {% hint style="info" %}
@@ -37,4 +37,3 @@ Os terrenos de jogadores banidos seguem o mesmo prazo.
 {% endhint %}
 
 <sup><sub>\*Atualmente foi adicionado um limite máximo de 250.000 blocos por terrenos, não sendo possível expandir mais que isso. Máximo (500x500)<sub></sup>
-

@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Tradições Brasileiras do survival.
 icon: flag-swallowtail
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -11,7 +11,7 @@ coverY: 0
 
 A categoria Tradições Brasileiras conta com 26 tags obtidas durante as caixas Tradições Brasileiras ao longo dos anos.
 
-Todas as tags da categoria Tradições Brasileiras são permanentes, os períodos listados nesta página representa apenas o tempo que ficaram disponíveis para obtenção por parte dos jogadores.&#x20;
+Todas as tags da categoria Tradições Brasileiras são permanentes, os períodos listados nesta página representa apenas o tempo que ficaram disponíveis para obtenção por parte dos jogadores.
 
 ## Listagem
 

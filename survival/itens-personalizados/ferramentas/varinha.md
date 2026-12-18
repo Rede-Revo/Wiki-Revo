@@ -1,6 +1,6 @@
 ---
 icon: wand-magic-sparkles
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -8,7 +8,7 @@ coverY: 0
 
 ## Introdução
 
-A Varinha de Venda é uma ferramenta especial utilizada para vender rapidamente os itens armazenados em armazém, recebendo ainda um bônus especial sobre a venda.&#x20;
+A Varinha de Venda é uma ferramenta especial utilizada para vender rapidamente os itens armazenados em armazém, recebendo ainda um bônus especial sobre a venda.
 
 Quanto maior o nível da varinha, maior será o bônus concedido.
 
@@ -18,7 +18,7 @@ Segure a Varinha de Vendas e bata no armazém (Botão esquerdo do mouse), conten
 
 A varinha pode ser usada em baús, barris, caixas de Shulker e semelhantes.
 
-Ao usar a varinha, os itens presentes no armazém e caso elegível para venda serão todos vendidos automaticamente, e adicionado o bônus correspondente da varinha.&#x20;
+Ao usar a varinha, os itens presentes no armazém e caso elegível para venda serão todos vendidos automaticamente, e adicionado o bônus correspondente da varinha.
 
 ## Níveis
 
@@ -50,7 +50,7 @@ Para mais informações sobre o núcleo, acesse a página do [Núcleo de Proteç
 
 ## Uso em conjunto com outros bônus
 
-O bônus da Varinha de Vendas pode funcionar em conjunto com outros benefícios de venda disponíveis, como Booster de Vendas, Bonus de compra e venda, Set de Vendas, Bônus da loja, entre outros.&#x20;
+O bônus da Varinha de Vendas pode funcionar em conjunto com outros benefícios de venda disponíveis, como Booster de Vendas, Bonus de compra e venda, Set de Vendas, Bônus da loja, entre outros.
 
 {% hint style="info" %}
 Os diferentes benefícios são aplicados conforme a mecânica de cada sistema e não devem ser tratados necessariamente como uma simples soma direta das porcentagens.
@@ -59,9 +59,5 @@ Os diferentes benefícios são aplicados conforme a mecânica de cada sistema e 
 {% hint style="info" %}
 A Varinha de venda pode ser encontrada na [Caixa Divina](https://wiki.rederevo.com/survival/caixas/divina#itens).
 {% endhint %}
-
-
-
-
 
 <sup><sub>\*Os itens adicionados no /naovender, não serão vendidos mesmo usando o item.<sub></sup>\ <sup><sub>\*\*Exceto caso use um Núcleo de Proteção ou sistema equivalente.<sub></sup>

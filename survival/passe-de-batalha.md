@@ -1,6 +1,6 @@
 ---
 description: Complete missões, evolua de categoria e seja recompensado!
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -29,9 +29,6 @@ Receba recompensas ao evoluir de categoria para receber recompensas como itens, 
 
 Obtenha recompensas exclusivas de temporada como tags, efeitos, itens colecionáveis. O mesmo pode ser adquirido no **/cash shop** dentro do servidor.
 
-
-
 {% hint style="info" %}
 O Passe acompanha a duração de temporada portanto atente-se ao fim da mesma e a mudança total do passe atual removendo todo o avanço.
 {% endhint %}
-

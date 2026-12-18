@@ -9,7 +9,7 @@ description: Todas as informações que você precisa saber sobre o evento seman
 * Usando apenas tridentes, mate o último sobrevivente na arena e torne-se o vencedor ou mate a maior quantidade de inimigos e torne-se o matador;
 * Itens definidos pela equipe; (armadura de diamante, 16 maçãs douradas, 64 bifes e 2 tridentes);
 
-<figure><img src="../../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
 
 * As habilidades do mcMMO serão ativadas durante o evento;
 * Borda que reduz no decorrer da batalha;\
@@ -17,16 +17,13 @@ description: Todas as informações que você precisa saber sobre o evento seman
 
 ## » Como Participar
 
-1.  Entrar no evento:
-
-    * O tempo de entrada do evento é de **10 minutos;**
-    * Enquanto o evento estiver aberto, **limpe seu inventário** e use o comando `/warp eventos` e entre no portal de água a frente;
-    * Saia do evento a qualquer momento com `/batalha sair`&#x20;
-
-
+1. Entrar no evento:
+   * O tempo de entrada do evento é de **10 minutos;**
+   * Enquanto o evento estiver aberto, **limpe seu inventário** e use o comando `/warp eventos` e entre no portal de água a frente;
+   * Saia do evento a qualquer momento com `/batalha sair`
 2. Preparação para o evento:
    * Após o evento ser fechado você será teleportado para a arena onde ocorrerá a batalha;
-   * Você terá 30 segundos para se preparar para a batalha.&#x20;
+   * Você terá 30 segundos para se preparar para a batalha.
 3. Inicio da batalha:
    * Após passar o tempo de preparação será iniciado o combate todos x todos.
 
@@ -52,7 +49,7 @@ Qualquer suspeita de utilização de trapaça durante o combate, a equipe poder�
 
 * 💰 Premiação de **50.000 Coins**
 * &#x1F48E;**\[Liga]** 25 Pontos
-* <img src="../../.gitbook/assets/contador_de_almas_icon.png" alt="" data-size="line"> **Contador de Peixes Pescados**&#x20;
+* <img src="../../.gitbook/assets/contador_de_almas_icon.png" alt="" data-size="line"> **Contador de Peixes Pescados**
 
 #### [☠️](https://emojipedia.org/skull-and-crossbones/) **Matador**
 
@@ -60,4 +57,3 @@ Qualquer suspeita de utilização de trapaça durante o combate, a equipe poder�
 * <img src="../../.gitbook/assets/image (14) (1) (2) (1).png" alt="" data-size="line"> TAG **\[Lanceiro(a)]** durante 7 dias
 * Tridente do Lanceiro.
 * 💎 **\[Liga]** 50 Pontos
-

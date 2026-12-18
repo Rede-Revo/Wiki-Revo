@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Playtime do survival.
 icon: hourglass-half
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -22,4 +22,3 @@ Esta categoria de Playtime possui 20 tags.
 {% hint style="info" %}
 A visualização da tag pode ser consultada diretamente pelo /tags ou pelo /conquistas, em breve estará disponível a visualização por aqui.
 {% endhint %}
-

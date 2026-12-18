@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Couple do survival.
 icon: people
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

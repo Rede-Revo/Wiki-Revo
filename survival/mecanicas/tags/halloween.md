@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags halloween do survival.
 icon: bat
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -11,7 +11,7 @@ coverY: 0
 
 A categoria Halloween conta com 56 tags obtidas durante as caixas halloween ao longo dos anos.
 
-Todas as tags da categoria Halloween são permanentes, os períodos listados nesta página representa apenas o tempo que ficaram disponíveis para obtenção por parte dos jogadores.&#x20;
+Todas as tags da categoria Halloween são permanentes, os períodos listados nesta página representa apenas o tempo que ficaram disponíveis para obtenção por parte dos jogadores.
 
 ## Listagem
 

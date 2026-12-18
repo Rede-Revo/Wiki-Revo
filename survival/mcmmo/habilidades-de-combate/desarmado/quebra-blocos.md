@@ -1,6 +1,6 @@
 ---
 description: Olha o muque do pai!
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -11,6 +11,3 @@ Permite transformar tijolos de pedra em tijolos de pedra rachados.\
 
 * [x] Habilidade passiva
 * [x] Requer nível 0.
-
-
-

@@ -1,6 +1,6 @@
 ---
 description: Todas as informações que você precisa saber sobre o evento semanal Arqueiro.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -21,10 +21,10 @@ coverY: 0
 1. Entrar no evento:
    * O tempo de entrada do evento é de **10 minutos;**
    * Enquanto o evento estiver aberto, **limpe seu inventário** e use o comando `/warp eventos` e entre no portal de água a frente;
-   * Saia do evento a qualquer momento com `/batalha sair`&#x20;
+   * Saia do evento a qualquer momento com `/batalha sair`
 2. Preparação para o evento:
    * Após o evento ser fechado você será teleportado para a arena onde ocorrerá a batalha;
-   * Você terá 30 segundos para se preparar para a batalha.&#x20;
+   * Você terá 30 segundos para se preparar para a batalha.
 3. Inicio da batalha:
    * Após passar o tempo de preparação será iniciado o combate todos x todos.
 
@@ -55,6 +55,5 @@ Qualquer suspeita de utilização de trapaça durante o combate, a equipe poder�
 
 * 💰 Premiação de **100.000 Coins**
 * <img src="../../.gitbook/assets/image (14) (1) (2) (1).png" alt="" data-size="line"> TAG **\[Sniper]** durante 7 dias
-* <img src="../../.gitbook/assets/contador_de_sacrificios.png" alt="" data-size="line"> **Contador de Flechas**&#x20;
+* <img src="../../.gitbook/assets/contador_de_sacrificios.png" alt="" data-size="line"> **Contador de Flechas**
 * 💎 **\[Liga]** 50 Pontos
-

@@ -2,7 +2,7 @@
 description: >-
   Mineração é uma habilidade focada na mineração. Uma das vantagens mais
   visíveis é um maior rendimento nos drops de minérios.
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -49,7 +49,7 @@ coverY: 0
 
 ### Uso
 
-* Habilidade é evoluída com a quebra de blocos mineráveis, como pedra, arenito ou qualquer minério, por exemplo.&#x20;
+* Habilidade é evoluída com a quebra de blocos mineráveis, como pedra, arenito ou qualquer minério, por exemplo.
 
 ### Up - Dicas
 
@@ -57,7 +57,7 @@ coverY: 0
 * Ao minerar, deixe quaisquer blocos de minério para trás e continue explorando. Quando a área estiver limpa e os minérios mais expostos, ative o super breaker para ter uma chance de drop triplo.
 * O buff da Pressa II (obtido através de poção ou sinalizador), combinado com uma Picareta de Diamante Eficiência V, permite que a pedra seja quebrada instantaneamente. Ou, com uma Picareta Eficiência VI, adquirida na Caixa Comum, permite que quebre instantaneamente sem o uso do efeito de Pressa.
 
-## &#x20;Tabela de EXP ganho
+## Tabela de EXP ganho
 
 | Bloco                           | Valor |
 | ------------------------------- | ----- |

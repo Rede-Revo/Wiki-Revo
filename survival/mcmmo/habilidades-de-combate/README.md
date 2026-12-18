@@ -2,7 +2,7 @@
 description: >-
   Habilidades de combate podem lhe fornecer stats extra, como mais dano, mais
   resistência, etc.
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -29,4 +29,3 @@ coverY: 0
 {% content-ref url="domesticacao/" %}
 [domesticacao](domesticacao/)
 {% endcontent-ref %}
-

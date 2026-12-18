@@ -1,6 +1,6 @@
 ---
 description: Informações sobre os VIPs.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -16,7 +16,7 @@ Quanto maior for o VIP mais cash ele vai custar, os valores são:
 
 |    Cargo   | Preço |
 | :--------: | :---: |
-|   Super    |  1500 |
+|    Super   |  1500 |
 |    Ultra   |  3000 |
 |   Legend   |  4500 |
 | Especial\* |  6000 |
@@ -36,4 +36,3 @@ Este ocorre em datas especiais do servidor por tempo limitado e pode ser adquiri
 {% hint style="warning" %}
 \*Atente-se no momento da ativação: O **kit de ativação** somente é entregue no servidor no qual você adquiriu o produto no **/cash shop**.
 {% endhint %}
-

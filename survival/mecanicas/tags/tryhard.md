@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Tryhard do survival.
 icon: pickaxe
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -9,7 +9,7 @@ coverY: 0
 
 ## Introdução
 
-As tags Tryhard são conquistas pelo nível total de mcMMO no Survival, esse nível é a soma dos níveis das suas habilidades, a única exceção é a tag Tryhard ☠ que tem como requisito alcançar o nível 1.000 em cada habilidade.&#x20;
+As tags Tryhard são conquistas pelo nível total de mcMMO no Survival, esse nível é a soma dos níveis das suas habilidades, a única exceção é a tag Tryhard ☠ que tem como requisito alcançar o nível 1.000 em cada habilidade.
 
 Quando atingir o requisito de uma tag, abra o menu `/conquistas` e resgate a recompensa correspondente, lembrando que a tag é ativada imediatamente na sua conta no momento do resgate.
 
@@ -22,4 +22,3 @@ Esta categoria Tryhard possui 21 tags.
 {% hint style="info" %}
 A visualização da tag pode ser consultada diretamente pelo /tags ou pelo /conquistas, em breve estará disponível a visualização por aqui.
 {% endhint %}
-

@@ -2,7 +2,7 @@
 description: >-
   Temporadas duram em média 90 dias e alteram funcionalidades diversas de nossos
   servidores.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -33,7 +33,7 @@ Jogadores que estiverem no top no final de temporada, serão recompensados com r
 
 * Descrição: Jogadores com mais cash da temporada. Este ranking não reseta.
 * Premiação:
-  * 1º lugar: TAG <img src="../../.gitbook/assets/image (3) (1).png" alt="" data-size="original">+ Troféu
+  * 1º lugar: TAG <img src="../../.gitbook/assets/image (2) (1).png" alt="" data-size="original">+ Troféu
   * 2º lugar: TAG ![](<../../.gitbook/assets/image (4).png>)
   * 3º lugar: TAG ![](<../../.gitbook/assets/image (5).png>)
 
@@ -116,6 +116,3 @@ Jogadores que estiverem no top no final de temporada, serão recompensados com r
   * 1º lugar: TAG ![](<../../.gitbook/assets/image (29).png>) + \[Liga] 250 + Troféu
   * 2º lugar: TAG ![](<../../.gitbook/assets/image (30).png>) + \[Liga] 200
   * 3º lugar: TAG ![](<../../.gitbook/assets/image (117).png>) + \[Liga] 150
-
-
-

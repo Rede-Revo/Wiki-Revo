@@ -1,6 +1,6 @@
 ---
 icon: seedling
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -18,7 +18,7 @@ A área é representado no formato largura x comprimento.
 
 <table><thead><tr><th width="165">Nível</th><th width="114">Área</th></tr></thead><tbody><tr><td>Super Plantio I</td><td>3x1</td></tr><tr><td>Super Plantio II</td><td>3x2</td></tr><tr><td>Super Plantio III</td><td>3x3</td></tr></tbody></table>
 
-Para que o item funcione, basta ter a semente no inventário e blocos plantáveis disponíveis dentro da área.&#x20;
+Para que o item funcione, basta ter a semente no inventário e blocos plantáveis disponíveis dentro da área.
 
 {% hint style="warning" %}
 Por usar a ação de interagir para plantar, a Enxada não consegue arar blocos, por isso, caso queira arar precisará de outra enxada.
@@ -26,11 +26,11 @@ Por usar a ação de interagir para plantar, a Enxada não consegue arar blocos,
 
 ## Durabilidade
 
-Cada planta colocada pelo Super Plantio consome 1 ponto de durabilidade, independente do encantamento de durabilidade aplicado no item.&#x20;
+Cada planta colocada pelo Super Plantio consome 1 ponto de durabilidade, independente do encantamento de durabilidade aplicado no item.
 
 Para as outras ações segue o consumo padrão do jogo.
 
-## Encantamentos&#x20;
+## Encantamentos
 
 As Enxadas de Halloween com Super Plantio possuem encantamentos como qualquer utro item, sendo definidos de forma aleatória e podendo existir originalmente com os encantamos
 
@@ -58,7 +58,7 @@ Raridade: <mark style="color:orange;">✦✦✦✦✦</mark>
 
 A Enxada de Halloween com Super Plantio foi disponibilizada durante a Caixa de Halloween 2025, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.

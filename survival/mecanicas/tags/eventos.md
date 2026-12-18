@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Eventos do survival.
 icon: fantasy-flight-games
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

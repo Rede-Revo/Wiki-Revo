@@ -2,7 +2,7 @@
 description: >-
   Informações referentes ao compartilhamento de tela para verificação de
   arquivos contendo trapaças.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -40,7 +40,7 @@ Qualquer quebra das regras citadas abaixo será interpretada como **tentativa de
 * Proibido reiniciar qualquer processo enquanto minecraft estiver executado.
 * Proibido apagar qualquer executável (.exe) pós minecraft executado.
 * Proibido uso de máquina virtual.
-* Proibido ter executáveis de cheats baixados.&#x20;
+* Proibido ter executáveis de cheats baixados.
 * Proibido ter os serviços (pcasvc, sysmain, dps, bam e dusmsvc) desativados.
 * Proibido gravações ou clipes do processo de telagem, responsabilidade de gravação por parte do membro da equipe para possíveis contestações.
 * Proibido alterar/apagar qualquer key do registro.

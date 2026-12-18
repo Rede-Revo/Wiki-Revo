@@ -1,6 +1,6 @@
 ---
 icon: fire
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -19,7 +19,13 @@ A carga atual, a capacidade e a porcentagem podem ser consultadas na descrição
 
 ## Níveis
 
-<table><thead><tr><th>Nível</th><th>Velocidade da fornalha</th><th>Capacidade (itens com a carga cheia)</th><th>XP para encher do zero</th></tr></thead><tbody><tr><td>ɪ</td><td>1,25x</td><td>900</td><td>450 XP</td></tr><tr><td>ɪɪ</td><td>1,5x</td><td>2.160</td><td>1.080 XP</td></tr><tr><td>ɪɪɪ</td><td>1,75x</td><td>3.780</td><td>1.890 XP</td></tr><tr><td>ɪᴠ</td><td>2x</td><td>5.760</td><td>2.880 XP</td></tr><tr><td>ᴠ</td><td>2,5x</td><td>10.800</td><td>5.400 XP</td></tr></tbody></table>
+| Nível | Velocidade da fornalha | Capacidade (itens com a carga cheia) | XP para encher do zero |
+| ----- | ---------------------- | ------------------------------------ | ---------------------- |
+| ɪ     | 1,25x                  | 900                                  | 450 XP                 |
+| ɪɪ    | 1,5x                   | 2.160                                | 1.080 XP               |
+| ɪɪɪ   | 1,75x                  | 3.780                                | 1.890 XP               |
+| ɪᴠ    | 2x                     | 5.760                                | 2.880 XP               |
+| ᴠ     | 2,5x                   | 10.800                               | 5.400 XP               |
 
 ## Recarga
 
@@ -37,7 +43,12 @@ A Forja Natalina é temporária e só estará disponível durante o evento natal
 A chance inicial é de 50%. Também é possível investir coins para aumentar a chance: cada 100.000 coins investidos somam uma porcentagem que depende do nível do carvão.\
 Caso o aprimoramento falhe, um dos carvões e os coins são perdidos.
 
-<table><thead><tr><th>Aprimoramento</th><th>Custo base</th><th>Chance por 100.000 coins</th><th>Custo total para 100%</th></tr></thead><tbody><tr><td>ɪ para ɪɪ</td><td>200.000 coins</td><td>+10%</td><td>700.000 coins</td></tr><tr><td>ɪɪ para ɪɪɪ</td><td>400.000 coins</td><td>+5%</td><td>1.400.000 coins</td></tr><tr><td>ɪɪɪ para ɪᴠ</td><td>600.000 coins</td><td>+2,5%</td><td>2.600.000 coins</td></tr><tr><td>ɪᴠ para ᴠ</td><td>1.000.000 coins</td><td>+2%</td><td>3.500.000 coins</td></tr></tbody></table>
+| Aprimoramento | Custo base      | Chance por 100.000 coins | Custo total para 100% |
+| ------------- | --------------- | ------------------------ | --------------------- |
+| ɪ para ɪɪ     | 200.000 coins   | +10%                     | 700.000 coins         |
+| ɪɪ para ɪɪɪ   | 400.000 coins   | +5%                      | 1.400.000 coins       |
+| ɪɪɪ para ɪᴠ   | 600.000 coins   | +2,5%                    | 2.600.000 coins       |
+| ɪᴠ para ᴠ     | 1.000.000 coins | +2%                      | 3.500.000 coins       |
 
 O nível ᴠ é o máximo e não pode ser aprimorado.
 
@@ -49,6 +60,11 @@ Os carvões só são consumidos quando o aprimoramento é confirmado. Se o menu 
 
 O Carvão Natalino pode ser obtido na Caixa Natalina de 2026, com o nível sorteado entre ɪɪ e ᴠ:
 
-<table><thead><tr><th>Nível</th><th>Chance (quando o prêmio é o carvão)</th></tr></thead><tbody><tr><td>ɪɪ</td><td>50%</td></tr><tr><td>ɪɪɪ</td><td>30%</td></tr><tr><td>ɪᴠ</td><td>14%</td></tr><tr><td>ᴠ</td><td>6%</td></tr></tbody></table>
+| Nível | Chance (quando o prêmio é o carvão) |
+| ----- | ----------------------------------- |
+| ɪɪ    | 50%                                 |
+| ɪɪɪ   | 30%                                 |
+| ɪᴠ    | 14%                                 |
+| ᴠ     | 6%                                  |
 
 O carvão de nível ɪ só pode ser resgatado na Loja Natalina (/biscoitos), por 2 biscoitos e 1.000.000 de coins.

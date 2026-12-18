@@ -1,7 +1,7 @@
 ---
 description: Set de Vendas ou Set Estranho
 icon: helmet-battle
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 layout:
   width: default
@@ -52,7 +52,7 @@ Bônus = 0,5+(Perfeição \* 0,015).\
 Exemplo:\
 Se o capacete de vendas tem 70% de perfeição, na fórmula ficaria:\
 Bônus = 0,5+(70 \* 0,015) = 0,5+1,05 = 1,55\
-Ou seja, o bônus nesse caso seria de 1,55%, mas isso é exibido na lore/descrição da parte do set.&#x20;
+Ou seja, o bônus nesse caso seria de 1,55%, mas isso é exibido na lore/descrição da parte do set.
 
 {% hint style="info" %}
 O valor exibido na descrição do item possui apenas duas casas decimais, porém o cálculo das vendas utiliza o valor interno completo, por esse motivo, somar apenas as porcentagens exibidas na descrição do item, pode resultar em uma pequena diferença em relação ao valor final recebido.
@@ -70,7 +70,7 @@ Vamos imaginar os seguintes bônus para cada set:\
 se somar todos esses valores chegará em 5,95%, teoricamente esse é o valor total do bônus, porém, devido as casas decimais internas utilizadas pelo sistema, o bônus real desse conjunto é de 5,945, esse valor real, é calculado com base na fórmula do bônus pelo nível de perfeição.
 
 {% hint style="info" %}
-Essa foi uma breve explicação de como funciona o cálculo do sistema internamente. Os cálculos demonstrados aqui, apenas servem como base de comparação, ainda assim, no resultado final, podem ter divergências, pois o servidor trabalha apenas até duas casas decimais nos Coins.&#x20;
+Essa foi uma breve explicação de como funciona o cálculo do sistema internamente. Os cálculos demonstrados aqui, apenas servem como base de comparação, ainda assim, no resultado final, podem ter divergências, pois o servidor trabalha apenas até duas casas decimais nos Coins.
 {% endhint %}
 
 ### Set Perfeito

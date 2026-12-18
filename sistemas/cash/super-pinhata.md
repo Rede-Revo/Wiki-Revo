@@ -1,6 +1,6 @@
 ---
 description: Celebração, Recompensas e Diversão!
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -41,6 +41,3 @@ Quando destruída será ativado um efeito de **bônus mcMMO 3x** durante **1 hor
 ## Como participar
 
 Basta ir ao **/spawn** no horário divulgado em nossa [comunidade](https://discord.gg/rederevo), mas lembre-se de que, para ter o direito de participar do evento Super Pinhata, os jogadores devem ter votado no servidor no dia do evento. Aqueles que não votaram serão impedidos de atacar a pinhata e perderão a chance de receber as recompensas.
-
-
-

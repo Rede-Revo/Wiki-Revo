@@ -2,7 +2,7 @@
 description: >-
   Em nosso servidor, utilizamos um sistema de chaves especiais para abrir caixas
   no spawn.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -19,7 +19,7 @@ Atualmente, estão presentes no nosso servidor as seguintes chaves:
 
 ## Chave Comum
 
-É possível adquirir chaves comuns votando em nosso site: [https://votar.rederevo.com](https://votar.rederevo.com)&#x20;
+É possível adquirir chaves comuns votando em nosso site: [https://votar.rederevo.com](https://votar.rederevo.com)
 
 ## Chave Rara
 

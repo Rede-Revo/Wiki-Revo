@@ -1,6 +1,6 @@
 ---
 description: Todas as informações que você precisa saber sobre o evento semanal Guerreiro.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -11,17 +11,17 @@ coverY: 0
 * Batalha 1v1 entre vários jogadores, o jogador que derrotar todos seus oponentes vence;
 * Itens definidos pela equipe; (armadura de netherite, espada, machado, poções de força e agilidade e 64 maçãs encantadas)
 
-<figure><img src="../../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
 
 ## » Como Participar
 
 1. Entrar no evento:
    * O tempo de entrada do evento é de **10 minutos;**
    * Enquanto o evento estiver aberto, **limpe seu inventário** e use o comando `/warp eventos` e entre no portal de água a frente;
-   * Saia do evento a qualquer momento com `/batalha sair`&#x20;
+   * Saia do evento a qualquer momento com `/batalha sair`
 2. Preparação para o evento:
    * Após o evento ser fechado você será teleportado para a arena onde ocorrerá a batalha;
-   * Você terá 30 segundos para se preparar para a batalha.&#x20;
+   * Você terá 30 segundos para se preparar para a batalha.
 3. Inicio da batalha:
    * Após passar o tempo de preparação será iniciado os duelos 1v1.
 
@@ -53,4 +53,3 @@ Qualquer suspeita de utilização de trapaça durante o combate, a equipe poder�
 
 * 💰 Premiação de **25.000 Coins**
 * &#x1F48E;**\[Liga] 10** Pontos
-

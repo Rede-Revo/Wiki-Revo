@@ -1,7 +1,7 @@
 ---
 description: Página que explica como funciona a renderização do Survival.
 icon: grid-4
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -31,7 +31,7 @@ Na versão Java, existe uma forma nativa para visualizar as divisões das chunks
 
 ## Distância de visualização
 
-Essa distância está definida para 4 chunks para cada lado, além da atual do jogador, ela é responsável por tudo que o jogador consegue ver. O jogador pode alterar sua distância de visualização(renderização), mas só terá efeito do mínimo até 4 chunks, após isso, é irrelevante a quantidade de chunks informada, o jogador só conseguirá visualizar 4 chunks.&#x20;
+Essa distância está definida para 4 chunks para cada lado, além da atual do jogador, ela é responsável por tudo que o jogador consegue ver. O jogador pode alterar sua distância de visualização(renderização), mas só terá efeito do mínimo até 4 chunks, após isso, é irrelevante a quantidade de chunks informada, o jogador só conseguirá visualizar 4 chunks.
 
 ## Distância de simulação
 
@@ -51,7 +51,7 @@ Essa distância está definida para 4 chunks para cada lado, e ela é responsáv
 
 <table data-search="false"><thead><tr><th width="166">Representação</th><th width="200">Distância</th></tr></thead><tbody><tr><td>⬜</td><td>Chunk do Jogador</td></tr><tr><td>🟦</td><td>1 chunk</td></tr><tr><td>🟩</td><td>2 chunks</td></tr><tr><td>🟨</td><td>3 chunks</td></tr><tr><td>🟥</td><td>4 chunks</td></tr><tr><td>⬛</td><td>5 chunks</td></tr></tbody></table>
 
-Após a 6ª chunk, os mecanismos deixam de serem atualizados, sendo necessário outro jogador para carregar area maior que essa.&#x20;
+Após a 6ª chunk, os mecanismos deixam de serem atualizados, sendo necessário outro jogador para carregar area maior que essa.
 
 ### Funcionamento
 

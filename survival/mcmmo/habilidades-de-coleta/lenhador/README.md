@@ -1,6 +1,6 @@
 ---
 description: Lenhador é uma habilidade focada no corte de árvores utilizando um machado.
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -29,9 +29,7 @@ coverY: 0
 [colheita-de-madeira.md](colheita-de-madeira.md)
 {% endcontent-ref %}
 
-
-
-## &#x20;Técnicas
+## Técnicas
 
 ### Uso:
 
@@ -43,7 +41,7 @@ Para evoluir a habilidade é necessário quebrar madeiras ou blocos de cogumelo,
 * Crie uma árvore de cogumelo usando farinha de osso em cogumelos plantados em terra, terra grossa, blocos de grama, terra enraizada, blocos de musgo, micélio ou podzol. Cogumelos podem ser plantados em micélio ou podzol em qualquer nível de luz. Essa é uma das melhores técnicas de up.
 * Poções Haste II podem ser fabricadas a partir da habilidade Alquimia após o nível 125 de Alquimia. Eles permitirão que você corte árvores mais rapidamente. Para agilizar ainda mais, você pode cortar as árvores com um Machado Supremo de Eficiência VI, adquirido através da Caixa Épica.
 
-## &#x20;Tabela de EXP ganho
+## Tabela de EXP ganho
 
 {% hint style="info" %}
 EXP ganho apenas por quebra de blocos gerados naturalmente ou por farinha de osso!» Tabela de EXP ganho - Corte de Madeira

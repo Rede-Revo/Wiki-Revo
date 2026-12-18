@@ -2,13 +2,13 @@
 description: >-
   Temporadas duram em média 90 dias e alteram coisas diversas de nossos
   servidores.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
 # 🎲 Temporadas
 
-## &#x20;Informações
+## Informações
 
 As Temporadas no BoxPvP são períodos que tematizam o servidor em relação a construções, itens, tags, eventos, etc...
 

@@ -1,6 +1,6 @@
 ---
 description: Colecione "troféus" ao abater inimigos e decapitá-los.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

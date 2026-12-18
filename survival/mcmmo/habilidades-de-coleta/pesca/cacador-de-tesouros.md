@@ -3,7 +3,7 @@ description: >-
   Permite encontrar tesouros únicos durante a pesca. É combinada com a
   habilidade Caçador mágico para também conceder itens encantados. É necessário
   ter nível 8 em Pesca.
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -43,7 +43,7 @@ coverY: 0
 | <img src="../../../../.gitbook/assets/image (14) (2).png" alt="" data-size="line"> 16x Barra de ouro            |
 | <img src="../../../../.gitbook/assets/image (16) (1) (1).png" alt="" data-size="line"> 1x Etiqueta              |
 | <img src="../../../../.gitbook/assets/image (8) (1) (2).png" alt="" data-size="line"> 32x Frasco de experiência |
-| <img src="../../../../.gitbook/assets/image (2) (1) (3).png" alt="" data-size="line"> 1x Balde com salmão       |
+| <img src="../../../../.gitbook/assets/image (33) (1).png" alt="" data-size="line"> 1x Balde com salmão          |
 | <img src="../../../../.gitbook/assets/image (19) (1) (1).png" alt="" data-size="line"> 1x Totem da imortalidade |
 
 ### » Raro «
@@ -61,7 +61,7 @@ coverY: 0
 | <img src="../../../../.gitbook/assets/image (16) (1) (1).png" alt="" data-size="line"> 2x Etiqueta              |
 | <img src="../../../../.gitbook/assets/image (8) (1) (2).png" alt="" data-size="line"> 64x Frasco de experiência |
 | <img src="../../../../.gitbook/assets/image (49) (1).png" alt="" data-size="line"> 1x Balde com baiacu          |
-|  <img src="../../../../.gitbook/assets/image (50) (1).png" alt="" data-size="line"> 1x Ovo de tartaruga         |
+| <img src="../../../../.gitbook/assets/image (50) (1).png" alt="" data-size="line"> 1x Ovo de tartaruga          |
 | <img src="../../../../.gitbook/assets/image (11) (2).png" alt="" data-size="line"> 1x Sino                      |
 
 ### » Épico «
@@ -70,13 +70,13 @@ coverY: 0
 | -------------------------------------------------------------------------------------------------------------- |
 | <img src="../../../../.gitbook/assets/image (42) (1) (1).png" alt="" data-size="line"> Capacete de malha       |
 | <img src="../../../../.gitbook/assets/image (44) (1).png" alt="" data-size="line"> Peitoral de malha           |
-| <img src="../../../../.gitbook/assets/image (33) (1) (1).png" alt="" data-size="line"> Calças de malha         |
+| <img src="../../../../.gitbook/assets/image (5) (2) (2).png" alt="" data-size="line"> Calças de malha          |
 | <img src="../../../../.gitbook/assets/image (37) (1).png" alt="" data-size="line"> Botas de malha              |
 | <img src="../../../../.gitbook/assets/image (48) (1).png" alt="" data-size="line"> 1x Balde com peixe tropical |
 | <img src="../../../../.gitbook/assets/image (31) (1) (1).png" alt="" data-size="line"> 1x Lagrima de ghast     |
 | <img src="../../../../.gitbook/assets/image (26) (2).png" alt="" data-size="line"> 6x Diamante                 |
 | <img src="../../../../.gitbook/assets/image (34) (1).png" alt="" data-size="line"> 5x Maça dourada encantada   |
-|  <img src="../../../../.gitbook/assets/image (6) (4).png" alt="" data-size="line"> 1x Ovo gerador de galinha   |
+| <img src="../../../../.gitbook/assets/image (6) (4).png" alt="" data-size="line"> 1x Ovo gerador de galinha    |
 | <img src="../../../../.gitbook/assets/image (53) (1).png" alt="" data-size="line"> 1x Escama de tartaruga      |
 | <img src="../../../../.gitbook/assets/image (7) (1) (1) (2).png" alt="" data-size="line"> 1x Concha de náutilo |
 
@@ -95,7 +95,7 @@ coverY: 0
 | <img src="../../../../.gitbook/assets/image (25) (2).png" alt="" data-size="line"> 1x Casco de shulker               |
 | <img src="../../../../.gitbook/assets/image (47) (1).png" alt="" data-size="line"> 1x Ovos de sapo                   |
 | <img src="../../../../.gitbook/assets/image (46) (1).png" alt="" data-size="line"> 1x Fragmentos de netherita        |
-| <img src="../../../../.gitbook/assets/image (3) (3).png" alt="" data-size="line"> 1x Ovo gerador de zumbi            |
+| <img src="../../../../.gitbook/assets/image (2) (5).png" alt="" data-size="line"> 1x Ovo gerador de zumbi            |
 | <img src="../../../../.gitbook/assets/image (30) (2).png" alt="" data-size="line">1x Ovo gerador de esqueleto        |
 
 ### » Mítico «

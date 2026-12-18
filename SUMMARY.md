@@ -268,6 +268,10 @@
 
 ## BOXPVP
 
+```yaml
+hidden: true
+```
+
 * [🪙 Cash Shop](boxpvp/cash/README.md)
   * [💎 VIPs](boxpvp/cash/vips.md)
   * [🗝️ Chaves](boxpvp/cash/chaves.md)
@@ -303,9 +307,17 @@
 
 ## Guia Moderador
 
+```yaml
+hidden: true
+```
+
 * [Como usar o CoreProtect](guia-moderador/como-usar-o-coreprotect.md)
 
 ## Troubleshooting
+
+```yaml
+hidden: true
+```
 
 * [Contas e acesso](troubleshooting/contas-acesso/README.md)
   * [Transferência de conta](troubleshooting/contas-acesso/troca-transferencia-conta.md)

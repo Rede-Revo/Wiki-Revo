@@ -1,6 +1,6 @@
 ---
 description: Todas as informações que você precisa saber sobre o evento semanal Killer.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -11,7 +11,7 @@ coverY: 0
 * Mate o mate o último sobrevivente na arena e torne-se o vencedor ou mate a maior quantidade de inimigos e torne-se o matador;
 * Itens definidos pela equipe; (2 armaduras de netherite, espada, machado, arco, flecha, poções de força e agilidade, 65 maçãs encantadas);
 
-<figure><img src="../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
 
 * As habilidades do mcMMO serão desativadas durante o evento
 * Borda que reduz no decorrer da batalha;\
@@ -25,7 +25,7 @@ coverY: 0
    * Saia do evento a qualquer momento com `/batalha sair`.
 2. Preparação para o evento:
    * Após o evento ser fechado você será teleportado para a arena onde ocorrerá a batalha;
-   * Você terá 30 segundos para se preparar para a batalha.&#x20;
+   * Você terá 30 segundos para se preparar para a batalha.
 3. Inicio da batalha:
    * Após passar o tempo de preparação será iniciado o combate todos x todos.
 
@@ -56,5 +56,5 @@ Qualquer suspeita de utilização de trapaça durante o combate, a equipe poder�
 
 * 💰 Premiação de **100.000 Coins**
 * <img src="../../.gitbook/assets/image (14) (1) (2) (1).png" alt="" data-size="line"> TAG **\[Killer]** durante 7 dias
-* <img src="../../.gitbook/assets/contador_de_almas_icon.png" alt="" data-size="line"> **Contador de Almas**&#x20;
+* <img src="../../.gitbook/assets/contador_de_almas_icon.png" alt="" data-size="line"> **Contador de Almas**
 * &#x1F48E;**\[Liga]** 50 Pontos

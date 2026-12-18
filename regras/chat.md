@@ -3,7 +3,7 @@ description: >-
   O descumprimento de regras resultará em punição, então para uma melhor
   jogabilidade leia e respeite as mesmas, esta seção é aplicável a ações feitas
   através do chat do servidor, independente do chat.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -19,11 +19,9 @@ Para que todos se divirtam, é essencial o **respeito** entre todos os jogadores
 Ameaças e/ou perseguições a outros jogadores(as) sejam elas com relação à sua pessoa, sua família, seus bens ou sua conta também são incluídas neste tópico.\*
 {% endhint %}
 
-* &#x20;Em casos de ameaças e/ou perseguições em que ocorra a membros do servidor, independente dos meios de comunicação poderá ser aplicada **blacklist** dentro da rede de servidores.
+* Em casos de ameaças e/ou perseguições em que ocorra a membros do servidor, independente dos meios de comunicação poderá ser aplicada **blacklist** dentro da rede de servidores.
 
 ### Lista de Punições <a href="#lista-de-punicoes" id="lista-de-punicoes"></a>
-
-
 
 <table><thead><tr><th width="150" align="center">Incidência</th><th align="center">Punição</th></tr></thead><tbody><tr><td align="center">1</td><td align="center">Silenciamento temporário de 12 horas</td></tr><tr><td align="center">2</td><td align="center">Silenciamento temporário de 3 dias</td></tr><tr><td align="center">3</td><td align="center">Aviso + Silenciamento temporário de 7 dias</td></tr><tr><td align="center">4</td><td align="center">Aviso + Silenciamento temporário de 15 dias</td></tr><tr><td align="center">5</td><td align="center">Aviso + Banimento Permanente.</td></tr></tbody></table>
 
@@ -96,13 +94,9 @@ Exemplo: O mesmo clã só pode ser anunciado 2 vezes no período de um minuto, d
 
 ### Lista de Punições <a href="#lista-de-punicoes-5" id="lista-de-punicoes-5"></a>
 
-
-
 <table><thead><tr><th width="150" align="center">Incidência</th><th align="center">Punição</th></tr></thead><tbody><tr><td align="center">1</td><td align="center">Silenciamento temporário de 2 horas</td></tr><tr><td align="center">2</td><td align="center">Silenciamento temporário de 12 horas</td></tr><tr><td align="center">3</td><td align="center">Silenciamento temporário de 3 dias</td></tr><tr><td align="center">4 em diante</td><td align="center">Aviso + Silenciamento temporário de 7 dias</td></tr></tbody></table>
 
 ## Regra 07 - **Desinformação** <a href="#id-02" id="id-02"></a>
-
-
 
 Consiste em passar informações erradas aos jogadores intencionalmente com objetivo de se beneficiar ou prejudicá-los (relacionado ao jogo).
 

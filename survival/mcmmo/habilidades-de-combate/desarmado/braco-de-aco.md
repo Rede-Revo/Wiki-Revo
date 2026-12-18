@@ -1,6 +1,6 @@
 ---
 description: Aumenta o dano causado ao acertar jogadores ou mobs com os punhos.
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

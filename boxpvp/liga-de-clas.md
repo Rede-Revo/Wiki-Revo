@@ -3,7 +3,7 @@ description: >-
   Reúna membros, crie seu império e destaquem-se no servidor, ações realizadas
   pelos membros dos clã geram pontos de liga, os melhores clãs são
   recompensados!
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -24,20 +24,20 @@ Visualize todas informações com o comando `/liga` e visualize o desempenho de 
 
 Consulte os horários dos eventos clicando[ aqui](https://wiki.rederevo.com/eventos/agenda-de-eventos).
 
-|     Evento Agendado    |              Pontos              |
-| :--------------------: | :------------------------------: |
-|        Guerreiro       |                25                |
-|         Killer         |  Matador: 25 \| Sobrevivente: 25 |
-|        Besteiro        |  Matador: 25 \| Sobrevivente: 25 |
-| Pré Guerra (Build OFF) |                100               |
-|  Pré Guerra (Build ON) |                150               |
-|  Clã x Clã (Build OFF) |                100               |
-|  Clã x Clã (Build ON)  |                150               |
-|   Guerra (Build OFF)   |                250               |
-|    Guerra (Build ON)   |                300               |
-|         Torneio        |    1º: 75 \| 2º: 50 \| 3º: 25    |
-|     Tops Temporada     |  1º: 250 \| 2º: 200 \| 3º: 150   |
-|        Dominador       |                100               |
+|     Evento Agendado    |              Pontos             |
+| :--------------------: | :-----------------------------: |
+|        Guerreiro       |                25               |
+|         Killer         | Matador: 25 \| Sobrevivente: 25 |
+|        Besteiro        | Matador: 25 \| Sobrevivente: 25 |
+| Pré Guerra (Build OFF) |               100               |
+|  Pré Guerra (Build ON) |               150               |
+|  Clã x Clã (Build OFF) |               100               |
+|  Clã x Clã (Build ON)  |               150               |
+|   Guerra (Build OFF)   |               250               |
+|    Guerra (Build ON)   |               300               |
+|         Torneio        |    1º: 75 \| 2º: 50 \| 3º: 25   |
+|     Tops Temporada     |  1º: 250 \| 2º: 200 \| 3º: 150  |
+|        Dominador       |               100               |
 
 ## Pontuação Positiva (Fim de Temporada)
 
@@ -67,7 +67,7 @@ Jogadores que tentarem burlar a punição ao clã saindo ou debandando o mesmo, 
 
 ## Pontuação Negativa (Regra 18)
 
-Esta seção se aplica exclusivamente a **regra 18**, jogadores punidos pela mesma terão acréscimos na perca de pontos, consulte a regra clicando [aqui](https://wiki.rederevo.com/regras/jogabilidade#01-7).&#x20;
+Esta seção se aplica exclusivamente a **regra 18**, jogadores punidos pela mesma terão acréscimos na perca de pontos, consulte a regra clicando [aqui](https://wiki.rederevo.com/regras/jogabilidade#01-7).
 
 <table><thead><tr><th width="214.12972630246333" align="center">Incidência</th><th align="center">Pontos</th></tr></thead><tbody><tr><td align="center">1º</td><td align="center">-150</td></tr><tr><td align="center">2º</td><td align="center">-250</td></tr><tr><td align="center">3º</td><td align="center">-350</td></tr><tr><td align="center">4º</td><td align="center">-500</td></tr><tr><td align="center">5º+</td><td align="center">-1000</td></tr><tr><td align="center">Líder</td><td align="center">-1000</td></tr></tbody></table>
 
@@ -87,14 +87,14 @@ Reincidências remetem a punições aplicadas ao clã e não reincidências ao m
 
 ### Recompensa liga (Temporada)
 
-|     Posição    |                                 Recompensa                                |
-| :------------: | :-----------------------------------------------------------------------: |
-| Primeiro Lugar | <p>Troféu (Banner editado de clã) + 50k Cash ou </p><p>Troféu + 300R$</p> |
-|  Segundo Lugar |                             25k Cash ou 150R$                             |
-| Terceiro Lugar |                              10k Cash ou 50R$                             |
+|     Posição    |                                Recompensa                                |
+| :------------: | :----------------------------------------------------------------------: |
+| Primeiro Lugar | <p>Troféu (Banner editado de clã) + 50k Cash ou</p><p>Troféu + 300R$</p> |
+|  Segundo Lugar |                             25k Cash ou 150R$                            |
+| Terceiro Lugar |                             10k Cash ou 50R$                             |
 
 {% hint style="info" %}
-Sempre ao fim de um ciclo de liga, as recompensas deverão ser reivindicadas por um **Líder** do clã através de **Ticket** no discord do servidor.&#x20;
+Sempre ao fim de um ciclo de liga, as recompensas deverão ser reivindicadas por um **Líder** do clã através de **Ticket** no discord do servidor.
 
 ¹ Ao clã vencedor da liga mensal será necessário o envio da lista de 10 nicks de membros do clã para a entrega da tag.\
 ² A premiação respeitará ordem de prioridade e será entregue ao primeiro líder que abrir a solicitação através de ticket.

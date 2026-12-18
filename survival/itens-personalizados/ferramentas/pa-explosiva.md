@@ -1,6 +1,6 @@
 ---
 icon: shovel
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -8,7 +8,7 @@ coverY: 0
 
 ## Introdução
 
-A pá explosiva é uma ferramenta especial capaz de quebrar vários blocos  de uma só vez, sua área de atuação varia conforme o nível da explosão presente no item.
+A pá explosiva é uma ferramenta especial capaz de quebrar vários blocos de uma só vez, sua área de atuação varia conforme o nível da explosão presente no item.
 
 ## Funcionamento
 
@@ -16,12 +16,12 @@ Ao quebrar um bloco com a pá explosiva, os blocos ao redor também são quebrad
 
 A área é representada no formato, **largura** x **altura** x **profundidade**.
 
-<table><thead><tr><th width="159.6666259765625">Nível</th><th width="112.6666259765625" align="center">Área</th><th width="99.666748046875" data-type="number">Blocos</th></tr></thead><tbody><tr><td>Explosão I</td><td align="center">3 x 3 x 1</td><td>9</td></tr><tr><td>Explosão II</td><td align="center">3 x 3 x 2</td><td>18</td></tr><tr><td>Explosão III</td><td align="center">3 x 3 x 3 </td><td>27</td></tr></tbody></table>
+<table><thead><tr><th width="159.6666259765625">Nível</th><th width="112.6666259765625" align="center">Área</th><th width="99.666748046875" data-type="number">Blocos</th></tr></thead><tbody><tr><td>Explosão I</td><td align="center">3 x 3 x 1</td><td>9</td></tr><tr><td>Explosão II</td><td align="center">3 x 3 x 2</td><td>18</td></tr><tr><td>Explosão III</td><td align="center">3 x 3 x 3</td><td>27</td></tr></tbody></table>
 
 Não existe uma limitação específica de blocos que a explosão é aplicada, ou seja, qualquer bloco pode ser quebrado normalmente com uma pá, o efeito explosão será aplicado.
 
 {% hint style="info" %}
-Dependendo da velocidade com que os blocos são quebrados, alguns blocos dentro da área podem eventualmente não serem destruídos.&#x20;
+Dependendo da velocidade com que os blocos são quebrados, alguns blocos dentro da área podem eventualmente não serem destruídos.
 {% endhint %}
 
 Fora a explosão causada, a pá funciona como uma pá normal do Minecraft.
@@ -56,7 +56,7 @@ Raridade: <mark style="color:orange;">✦✦✦✦✦</mark>
 
 A Pá Explosiva foi disponibilizada durante a Caixa tradições Brasileiras 2025, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.

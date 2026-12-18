@@ -1,6 +1,6 @@
 ---
 description: Aprimore a fabricação de poções com a habilidade de Alquimia!
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

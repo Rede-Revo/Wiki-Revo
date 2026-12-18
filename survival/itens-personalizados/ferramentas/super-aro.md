@@ -1,6 +1,6 @@
 ---
 icon: seedling
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -8,7 +8,7 @@ coverY: 0
 
 ## Introdução
 
-A Enxada de páscoa com Super Aro, é uma ferramenta especial capaz de arar vários blocos  de uma só vez, sua área de atuação varia conforme o nível do Super Aro presente no item.
+A Enxada de páscoa com Super Aro, é uma ferramenta especial capaz de arar vários blocos de uma só vez, sua área de atuação varia conforme o nível do Super Aro presente no item.
 
 ## Funcionamento
 
@@ -16,9 +16,9 @@ Ao utilizar a Enxada de Páscoa com Super Aro para arar um bloco o Super Aro ara
 
 A área é representada no formato, **largura** x **comprimento**.
 
-<table><thead><tr><th width="159.6666259765625">Nível</th><th width="112.6666259765625" align="center">Área</th><th width="99.666748046875" data-type="number">Blocos</th></tr></thead><tbody><tr><td>Super Aro I</td><td align="center">3 x 1</td><td>3</td></tr><tr><td>Super Aro II</td><td align="center">3 x 2</td><td>6</td></tr><tr><td>Super Aro III</td><td align="center">3 x 3 </td><td>9</td></tr></tbody></table>
+<table><thead><tr><th width="159.6666259765625">Nível</th><th width="112.6666259765625" align="center">Área</th><th width="99.666748046875" data-type="number">Blocos</th></tr></thead><tbody><tr><td>Super Aro I</td><td align="center">3 x 1</td><td>3</td></tr><tr><td>Super Aro II</td><td align="center">3 x 2</td><td>6</td></tr><tr><td>Super Aro III</td><td align="center">3 x 3</td><td>9</td></tr></tbody></table>
 
-Qualquer bloco possível arar dentro do raio do nível da ferramenta, será arado de forma automática.&#x20;
+Qualquer bloco possível arar dentro do raio do nível da ferramenta, será arado de forma automática.
 
 {% hint style="info" %}
 Dependendo da velocidade com que os blocos são arados, alguns blocos dentro da área podem eventualmente não serem atingidos pelo efeito.
@@ -56,7 +56,7 @@ Raridade: <mark style="color:orange;">✦✦✦✦✦</mark>
 
 A Enxada de Páscoa com Super Aro foi disponibilizada durante a Caixa de páscoa 2025, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.

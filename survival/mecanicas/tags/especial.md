@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Especiais do survival.
 icon: star-christmas
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -19,6 +19,6 @@ A categoria Especiais conta com 30 tags, que foram adquiridas em eventos e momen
 A visualização da tag pode ser consultada diretamente pelo /tags, em breve estará disponível a visualização por aqui.
 {% endhint %}
 
-<sup><sub>\*A tag Booster ficará disponível enquanto o jogador continuar com os impulsos no servidor do discord da Rede Revo, ao parar os impulsos no discord, a tag não ficará mais disponível na sua conta.<sub></sup>&#x20;
+<sup><sub>\*A tag Booster ficará disponível enquanto o jogador continuar com os impulsos no servidor do discord da Rede Revo, ao parar os impulsos no discord, a tag não ficará mais disponível na sua conta.<sub></sup>
 
 <sup><sub>\*\*A tag Shaman é entregue a 10 jogadores do clan vencedor da liga mensal, o líder do clan deverá abrir ticket e enviar a lista com os 10 jogadores que receberão a tag, todos os 10 jogadores terão a tag com duração de 30 dias.<sub></sup>

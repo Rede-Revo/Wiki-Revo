@@ -2,7 +2,7 @@
 description: >-
   Todas as informações que você precisa saber sobre o evento semanal Pré-Guerra
   de Clãs (mcMMO)
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -13,9 +13,9 @@ coverY: 0
 *   Batalha entre vários clãs na mesma arena;
 
     Com fogo amigo entre os membros do clã desativado, os clãs lutarão entre si.
-* Itens definidos pela equipe; (3 armaduras de netherite,  1 bota e um capacete extra, espada, machado, arco, flecha, totem da imortalidade, poções de força, agilidade e invisibilidade,64 cenouras douradas, 64 bifes e kit de preparo para poções);
+* Itens definidos pela equipe; (3 armaduras de netherite, 1 bota e um capacete extra, espada, machado, arco, flecha, totem da imortalidade, poções de força, agilidade e invisibilidade,64 cenouras douradas, 64 bifes e kit de preparo para poções);
 
-<figure><img src="../../.gitbook/assets/image (96).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 
 * Habilidades do mcMMO ativadas;\
   Todas as habilidades do mcMMO serão ativadas no evento.

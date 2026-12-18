@@ -1,10 +1,10 @@
 ---
 description: Mais velocidade + chance de drops triplos.
-cover: ../../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
-# ⚒ Super Quebrador
+# ⚒️ Super Quebrador
 
 * [x] Requer nível 50;
 * [x] Mais velocidade;

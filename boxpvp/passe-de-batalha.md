@@ -1,7 +1,7 @@
 ---
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
-# ⛏ Passe de Batalha
+# ⛏️ Passe de Batalha
 

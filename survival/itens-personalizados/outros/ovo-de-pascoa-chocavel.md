@@ -1,6 +1,6 @@
 ---
 icon: candy-bar
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -26,7 +26,7 @@ Ao atingir a distância necessária, o ovo não entregará a recompensa de forma
 
 ## Ovo Chocado
 
-Quando a quantidade de progresso é alcançada, o ovo altera seu estado para chocado, alterando o nome exibindo, e agora o status de chocado e a lore/descrição, quando isso acontecer, não é mais necessário percorrer nenhuma distancia com esse ovo. \
+Quando a quantidade de progresso é alcançada, o ovo altera seu estado para chocado, alterando o nome exibindo, e agora o status de chocado e a lore/descrição, quando isso acontecer, não é mais necessário percorrer nenhuma distancia com esse ovo.\
 Ao interagir com o ovo(Botão direito do mouse) chocado, ele será aberto e entregará uma única recompensa entre sua lista, diretamente no inventário do jogador.
 
 ## Recompensas
@@ -35,29 +35,21 @@ Lista com todas as recompensas de cada raridade do Ovo de Páscoa.
 
 ### Ovo de Páscoa Comum
 
-Ao abrir um Ovo de Páscoa Comum (Chocado), o jogador irá receber em seu inventário de forma aleatória uma das seguintes recompensas:&#x20;
+Ao abrir um Ovo de Páscoa Comum (Chocado), o jogador irá receber em seu inventário de forma aleatória uma das seguintes recompensas:
 
 <table data-header-hidden data-search="true"><thead><tr><th>Recompensas Ovo de Páscoa Comum (Chocado)</th></tr></thead><tbody><tr><td>Ovo Gerador de Galinha</td></tr><tr><td>Ovo Gerador de Porco</td></tr><tr><td>Ovo Gerador de Vaca</td></tr><tr><td>Ovo Gerador de Ovelha</td></tr><tr><td>Ovo Gerador de Vaca Cogumelo</td></tr><tr><td>Ovo Gerador de Abelha</td></tr><tr><td>Ovo Gerador de Zumbi</td></tr><tr><td>Ovo Gerador de Aranha</td></tr><tr><td>Ovo Gerador de Esqueleto</td></tr><tr><td>Ovo Gerador de Cubo de Magma</td></tr><tr><td>Ovo Gerador de Creeper</td></tr><tr><td>Ovo Gerador de Piglin Zumbificado</td></tr><tr><td>Ovo Gerador de Breeze</td></tr><tr><td>Ovo Gerador de Bruxa</td></tr><tr><td>Ovo Gerador de Golem de Ferro</td></tr><tr><td>Ovo de Páscoa Raro</td></tr></tbody></table>
 
-
-
-
-
 ### Ovo de Páscoa Raro
 
-Ao abrir um Ovo de Páscoa Raro (Chocado), o jogador irá receber em seu inventário de forma aleatória uma das seguintes recompensas:&#x20;
+Ao abrir um Ovo de Páscoa Raro (Chocado), o jogador irá receber em seu inventário de forma aleatória uma das seguintes recompensas:
 
 <table data-header-hidden data-search="true"><thead><tr><th>Recompensas Ovo de Páscoa Raro (Chocado)</th></tr></thead><tbody><tr><td>Ovo Gerador de Abelha</td></tr><tr><td>Ovo Gerador de Zumbi</td></tr><tr><td>Ovo Gerador de Aranha</td></tr><tr><td>Ovo Gerador de Esqueleto</td></tr><tr><td>Ovo Gerador de Cubo de Magma</td></tr><tr><td>Ovo Gerador de Creeper</td></tr><tr><td>Ovo Gerador de Piglin Zumbificado</td></tr><tr><td>Ovo Gerador de Breeze</td></tr><tr><td>Ovo Gerador de Bruxa</td></tr><tr><td>Ovo Gerador de Golem de Ferro</td></tr><tr><td>Ovo de Páscoa Épico</td></tr></tbody></table>
 
-
-
 ### Ovo de Páscoa Épico
 
-Ao abrir um Ovo de Páscoa Épico (Chocado), o jogador irá receber em seu inventário de forma aleatória uma das seguintes recompensas:&#x20;
+Ao abrir um Ovo de Páscoa Épico (Chocado), o jogador irá receber em seu inventário de forma aleatória uma das seguintes recompensas:
 
 <table data-header-hidden data-search="true"><thead><tr><th>Recompensas Ovo de Páscoa Épico (Chocado)</th></tr></thead><tbody><tr><td>Ovo Gerador de Creeper</td></tr><tr><td>Ovo Gerador de Piglin Zumbificado</td></tr><tr><td>Ovo Gerador de Breeze</td></tr><tr><td>Ovo Gerador de Bruxa</td></tr><tr><td>Ovo Gerador de Golem de Ferro</td></tr></tbody></table>
-
-
 
 ## Evolução
 
@@ -68,13 +60,13 @@ Somente o Ovo de Páscoa Comum podia ser obtido diretamente, as versões raras e
 O nome mostra a raridade do item, já a lore/descrição exibe o progresso atual do ovo e as recompensas, informando também se o ovo está chocado ou não. Além disso, é pela descrição que você consegue validar se o item de fato é um Ovo de Páscoa com raridade.
 
 Nomes:\
-&#x20;  Ovo de Páscoa ᴄᴏᴍᴜᴍ \
-&#x20;  Ovo de Páscoa ʀᴀʀᴏ\
-&#x20;  Ovo de Páscoa ᴇᴘɪᴄᴏ\
+Ovo de Páscoa ᴄᴏᴍᴜᴍ\
+Ovo de Páscoa ʀᴀʀᴏ\
+Ovo de Páscoa ᴇᴘɪᴄᴏ\
 Caso chocado:\
-&#x20;  Ovo de Páscoa ᴄᴏᴍᴜᴍ (Chocado)\
-&#x20;  Ovo de Páscoa ʀᴀʀᴏ (Chocado)\
-&#x20;  Ovo de Páscoa ᴇᴘɪᴄᴏ (Chocado)
+Ovo de Páscoa ᴄᴏᴍᴜᴍ (Chocado)\
+Ovo de Páscoa ʀᴀʀᴏ (Chocado)\
+Ovo de Páscoa ᴇᴘɪᴄᴏ (Chocado)
 
 Descrição:\
 Choque este ovo especial para receber um Ovo Especial de forma aleatória, avance o progresso andando pelo mapa...
@@ -90,7 +82,7 @@ Choque este ovo especial para receber um Ovo Especial de forma aleatória, avanc
 
 O Ovo de Páscoa chocável foi disponibilizado durante a Caixa de Páscoa de 2026, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ela com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ela com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.

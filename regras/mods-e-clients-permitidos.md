@@ -3,7 +3,7 @@ description: >-
   Confira abaixo a lista de modificações em seu Minecraft que são permitidas em
   nossa rede e portanto não passíveis de punição. Qualquer alteração fora da
   lista estará sujeita a punição.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

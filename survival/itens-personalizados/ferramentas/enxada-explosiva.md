@@ -1,6 +1,6 @@
 ---
 icon: seedling
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -21,7 +21,7 @@ A área é representada no formato, **largura** x **comprimento**.
 Não existe uma limitação específica de blocos em que a explosão é aplicada, ou seja, qualquer bloco pode ser colhidos normalmente com uma enxada, o efeito explosão será aplicado.
 
 {% hint style="info" %}
-Dependendo da velocidade com que os blocos são quebrados, alguns blocos dentro da área podem eventualmente não ser destruídos.&#x20;
+Dependendo da velocidade com que os blocos são quebrados, alguns blocos dentro da área podem eventualmente não ser destruídos.
 {% endhint %}
 
 Fora a explosão causada, a enxada funciona como uma enxada normal do Minecraft.
@@ -56,7 +56,7 @@ Raridade: <mark style="color:orange;">✦✦✦✦✦</mark>
 
 A Enxada Natalina com Explosão foi disponibilizada durante a Caixa Natalina de 2025, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.

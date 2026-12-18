@@ -1,6 +1,6 @@
 ---
 icon: shield-plus
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -20,7 +20,7 @@ Caso a tentativa falhe, o núcleo irá proteger pelo menos um dos itens envolvid
 
 ## Proteção
 
-O núcleo possui duas possibilidades de proteção, sendo 100% de chance de proteger um item e 50% de chance de proteger os dois itens. Isso significa que, caso uma evolução falhe utilizando o núcleo de proteção, pelo menos um dos itens utilizados será preservado, mas além disso, existe 50% de chance dos dois itens serem preservados.&#x20;
+O núcleo possui duas possibilidades de proteção, sendo 100% de chance de proteger um item e 50% de chance de proteger os dois itens. Isso significa que, caso uma evolução falhe utilizando o núcleo de proteção, pelo menos um dos itens utilizados será preservado, mas além disso, existe 50% de chance dos dois itens serem preservados.
 
 ## Consumo do Núcleo
 
@@ -31,4 +31,3 @@ Por esse motivo, é recomendado usar o núcleo apenas quando realmente desejar p
 {% hint style="info" %}
 O Núcleo de Proteção pode ser encontrado na [Caixa Divina](https://wiki.rederevo.com/survival/caixas/divina#itens).
 {% endhint %}
-

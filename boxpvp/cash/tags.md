@@ -2,11 +2,11 @@
 description: >-
   Tudo sobre as TAGs do servidor. Ganhe TAGs em eventos, torneios, sendo o top
   ou comprando na loja do servidor.
-cover: ../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
-# 🏷 TAGs
+# 🏷️ TAGs
 
 ## Significado de TAG
 
@@ -22,11 +22,11 @@ Use `/tags` para ter acesso a todas as suas TAGs.
 TAGs dos eventos e torneios semanais são temporárias e duram 7 dias.
 {% endhint %}
 
-| Evento Semanal    | TAG                         |
-| ----------------- | --------------------------- |
-| Evento Arqueiro   | \[Sniper]                   |
-| Evento Guerreiro  | \[Guerreiro] e \[Guerreira] |
-| Evento Killer     | \[Killer]                   |
+| Evento Semanal   | TAG                         |
+| ---------------- | --------------------------- |
+| Evento Arqueiro  | \[Sniper]                   |
+| Evento Guerreiro | \[Guerreiro] e \[Guerreira] |
+| Evento Killer    | \[Killer]                   |
 
 | Torneio Semanal     | TAG                              |
 | ------------------- | -------------------------------- |

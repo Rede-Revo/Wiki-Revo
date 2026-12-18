@@ -3,7 +3,7 @@ description: >-
   O processo de aplicação ao cargo de aprendiz e construtor(a) em nossa equipe
   funciona a partir do envio de formulários de jogadores interessados em nos
   ajudar.
-cover: ../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -34,8 +34,6 @@ Em nosso [Discord](https://discord.com/invite/rederevo), no canal [#Comandos](ht
 O prazo mínimo para receber a resposta é de **10 dias**. Certifique-se de que seu chat privado no Discord esteja aberto, pois o bot enviará uma mensagem para agendarmos uma reunião.
 
 {% hint style="danger" %}
-
-
 1. Mentir em sua aplicação fará com que sua aplicação seja negada imediatamente;
 2. Pedir a algum membro da equipe que leia ou aceite sua aplicação fará com que sua aplicação seja negada imediatamente;
 3. O intervalo para criação de uma nova aplicação é de **3** meses, formulários enviados em um prazo menor serão desconsiderados.

@@ -1,6 +1,6 @@
 ---
 icon: helmet-battle
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -29,19 +29,19 @@ As peças possuem, por padrão, os seguintes encantamentos:
 
 ### Capacete de Páscoa
 
-<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Afinidade aquática</td><td>I</td></tr><tr><td>Durabilidade </td><td>V</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr><tr><td>Respiração</td><td>IV</td></tr></tbody></table>
+<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Afinidade aquática</td><td>I</td></tr><tr><td>Durabilidade</td><td>V</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr><tr><td>Respiração</td><td>IV</td></tr></tbody></table>
 
 ### Peitoral de Páscoa
 
-<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Durabilidade </td><td>V</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr></tbody></table>
+<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Durabilidade</td><td>V</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr></tbody></table>
 
 ### Calça de Páscoa
 
-<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Durabilidade </td><td>V</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr></tbody></table>
+<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Durabilidade</td><td>V</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr></tbody></table>
 
 ### Botas de Páscoa
 
-<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Durabilidade </td><td>V</td></tr><tr><td>Peso Pena</td><td>IV</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr></tbody></table>
+<table><thead><tr><th width="221.6666259765625">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Durabilidade</td><td>V</td></tr><tr><td>Peso Pena</td><td>IV</td></tr><tr><td>Proteção</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr></tbody></table>
 
 ## Descrição
 
@@ -51,7 +51,7 @@ As peças podem ser identificadas pela sua descrição/lore, os itens que conten
 
 O Set Tectônico de páscoa foi disponibilizado durante a Caixa de Páscoa de 2026, atualmente o item não pode mais ser obtido oficialmente pelo servidor.
 
-Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.&#x20;
+Esse item ainda está circulando pelo servidor, sendo possível obter ele com outros jogadores.
 
 {% hint style="info" %}
 Por ser um item limitado e serem itens dos jogadores, o valor do item precisa ser negociado diretamente entre os jogadores. O servidor ou a staff não interfere nisso.

@@ -1,12 +1,12 @@
 ---
 icon: pickaxe
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
 # Picareta Natalina
 
-## &#x20;<img src="../../../.gitbook/assets/pick_silk2.png" alt="" data-size="line"> Introdução
+## <img src="../../../.gitbook/assets/pick_silk2.png" alt="" data-size="line"> Introdução
 
 A Picareta Natalina é uma ferramenta especial disponibilizada durante o evento de Natal 2024, ela possui duas variações, diferenciadas pelo nível de encantamento Toque Suave, sendo nível 1 e nível 2.
 
@@ -24,7 +24,7 @@ Esse encantamento adiciona 25 pontos percentuais à chance de remover um spawner
 
 A chance final depende do vip do jogador:
 
-<table><thead><tr><th width="137.6666259765625">Vip</th><th width="180.333251953125">Chance Padrão</th><th width="188.6666259765625">Com Toque Suave ⅠⅠ</th></tr></thead><tbody><tr><td>Especial</td><td>75%</td><td>100%</td></tr><tr><td>Legend</td><td>50%</td><td>75%</td></tr><tr><td>Ultra </td><td>40%</td><td>65%</td></tr><tr><td>Super</td><td>30%</td><td>55%</td></tr><tr><td>Sem vip</td><td>15%</td><td>40%</td></tr></tbody></table>
+<table><thead><tr><th width="137.6666259765625">Vip</th><th width="180.333251953125">Chance Padrão</th><th width="188.6666259765625">Com Toque Suave ⅠⅠ</th></tr></thead><tbody><tr><td>Especial</td><td>75%</td><td>100%</td></tr><tr><td>Legend</td><td>50%</td><td>75%</td></tr><tr><td>Ultra</td><td>40%</td><td>65%</td></tr><tr><td>Super</td><td>30%</td><td>55%</td></tr><tr><td>Sem vip</td><td>15%</td><td>40%</td></tr></tbody></table>
 
 Por exemplo, se o jogador VIP Legend possui normalmente 50% de chance, utilizando a Picareta Natalina Toque Suave ⅠⅠ, essa chance passa para 75%.
 
@@ -40,7 +40,7 @@ Você pode consultar sua chance atual em <kbd>/mineração</kbd> , em Veio Rico.
 
 Todas as picaretas Natalinas possuem originalmente os seguintes encantamentos:
 
-<table><thead><tr><th width="150.9998779296875">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Eficiência</td><td>VI</td></tr><tr><td>Durabilidade </td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr><tr><td>Toque Suave</td><td>I ou II</td></tr></tbody></table>
+<table><thead><tr><th width="150.9998779296875">Encantamento</th><th width="109.6666259765625">Nível</th></tr></thead><tbody><tr><td>Eficiência</td><td>VI</td></tr><tr><td>Durabilidade</td><td>V</td></tr><tr><td>Remendo</td><td>I</td></tr><tr><td>Toque Suave</td><td>I ou II</td></tr></tbody></table>
 
 A única variação entre as unidades do item é o nível do Toque Suave, que era definido aleatoriamente no momento da obtenção.
 
@@ -51,7 +51,7 @@ Os encantamentos da Picareta Natalina podem ser removidos normalmente utilizando
 {% hint style="danger" %}
 ### ATENÇÃO
 
-O encantamento Toque Suave II não pode ser obtido através de livros encantados ou encontrados normalmente em outras ferramentas. Tenha cuidado ao utilizar um rebolo ou bigorna McMMO em uma picareta que possua esse encantamento.&#x20;
+O encantamento Toque Suave II não pode ser obtido através de livros encantados ou encontrados normalmente em outras ferramentas. Tenha cuidado ao utilizar um rebolo ou bigorna McMMO em uma picareta que possua esse encantamento.
 {% endhint %}
 
 ## Obtenção

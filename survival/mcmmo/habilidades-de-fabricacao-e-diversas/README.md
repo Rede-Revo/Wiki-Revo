@@ -2,7 +2,7 @@
 description: >-
   Essas habilidades podem lhe fornecer uma maior eficiência na fabricação,
   fabricações exclusivas, etc.
-cover: ../../../.gitbook/assets/Inserir_um_titulo_3.png
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 
@@ -25,4 +25,3 @@ coverY: 0
 {% content-ref url="fundicao/" %}
 [fundicao](fundicao/)
 {% endcontent-ref %}
-
