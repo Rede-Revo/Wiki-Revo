@@ -43,7 +43,12 @@ coverY: 0
 
 ## AutoClick
 
-Limitado a **15 clicks por segundo**.
+O uso de autoclick é permitido, desde que respeitadas as diretrizes abaixo:
+
+* **Limite de velocidade:** máximo de 15 cliques por segundo (CPS). Acima disso os hits podem ser cancelados e, em caso de insistência, o jogador pode ser desconectado.
+* **Uso em farms:** permitido somente com o jogador em frente ao computador, respeitando a Regra 13.
+* **Funções permitidas:** clique com os botões esquerdo e direito do mouse, No Hit Delay e No Jump Delay. Qualquer outra função pode ser enquadrada na Regra 18.
+* **Telagem:** é proibido usar autoclick que precise ser fechado para abrir ou rodar aplicativos de telagem. Tentar impedir ou dificultar verificações da equipe pode resultar em punição.
 
 ## Otimizadores Proibidos
 

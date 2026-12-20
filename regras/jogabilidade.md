@@ -214,7 +214,13 @@ O ato de não reportar trapaceiros explícitos ([Regra 18](jogabilidade.md#01-7)
 
 ## Regra 18 - Uso de Trapaças <a href="#id-01" id="id-01"></a>
 
-O uso de clientes, programas, modificações (mods), injeções no client que dê vantagens extras como por exemplo: encontrar minérios e outros blocos, bater mais longe ou correr mais rápido.
+É proibido usar qualquer recurso que dê vantagem sobre outros jogadores, seja ele interno ou externo ao jogo. Isso inclui:
+
+* **Clients e mods não permitidos.** Exemplos: encontrar minérios e outros blocos, bater mais longe, correr mais rápido ou ver através de blocos.
+* **Injeções e programas externos** que alterem ou leiam o jogo.
+* **Automações.** Qualquer recurso que execute ações ou responda por você de forma automática para obter vantagem.
+
+Ferramentas que constam na lista de mods e clients permitidos não se enquadram nesta regra.
 
 {% hint style="info" %}
 Você pode visualizar a lista de mods permitidos clicando [aqui](mods-e-clients-permitidos.md).
@@ -226,6 +232,10 @@ Você pode visualizar a lista de mods permitidos clicando [aqui](mods-e-clients-
 | 2          | Banimento de 30 dias |
 | 3          | Banimento de 45 dias |
 | 4          | Banimento permanente |
+
+{% hint style="danger" %}
+Além do banimento, o jogador punido por esta regra tem **todas as pontuações de ranking redefinidas**, incluindo pontos de Liga (mensal e temporada), resultados de Torneios e kills.
+{% endhint %}
 
 ## Regra 19 - Uso irregular da TAG ''Mito'' <a href="#id-01" id="id-01"></a>
 
