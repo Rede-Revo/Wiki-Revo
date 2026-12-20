@@ -217,10 +217,8 @@ O ato de não reportar trapaceiros explícitos ([Regra 18](jogabilidade.md#01-7)
 É proibido usar qualquer recurso que dê vantagem sobre outros jogadores, seja ele interno ou externo ao jogo. Isso inclui:
 
 * **Clients e mods não permitidos.** Exemplos: encontrar minérios e outros blocos, bater mais longe, correr mais rápido ou ver através de blocos.
-* **Injeções e programas externos** que alterem ou leiam o jogo.
+* **Injeções e programas externos** que alterem ou leiam o jogo para obter vantagem, **exceto os que constam na lista de mods e clients permitidos** (como o autoclick dentro das diretrizes).
 * **Automações.** Qualquer recurso que execute ações ou responda por você de forma automática para obter vantagem.
-
-Ferramentas que constam na lista de mods e clients permitidos não se enquadram nesta regra.
 
 {% hint style="info" %}
 Você pode visualizar a lista de mods permitidos clicando [aqui](mods-e-clients-permitidos.md).
