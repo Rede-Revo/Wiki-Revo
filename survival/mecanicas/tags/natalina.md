@@ -1,7 +1,7 @@
 ---
 description: Listagem de todas as tags Natalinas do survival.
 icon: tree-christmas
-cover: /broken/files/6jvb0IAdExu3UWJYzKpN
+cover: ../../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

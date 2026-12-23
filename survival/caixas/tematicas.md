@@ -1,7 +1,7 @@
 ---
 description: Lista com todas as caixas temáticas que já passaram pelo Survival.
 icon: box
-cover: /broken/files/6jvb0IAdExu3UWJYzKpN
+cover: ../../.gitbook/assets/bannercomfundorevo.png
 coverY: 0
 ---
 

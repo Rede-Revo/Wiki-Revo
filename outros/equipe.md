@@ -1,7 +1,32 @@
 ---
 description: Lista com cargos e funções da equipe do servidor.
-cover: /broken/files/6jvb0IAdExu3UWJYzKpN
-coverY: 0
+cover: ../.gitbook/assets/bannercomfundorevo.png
+coverY: 22.226179875333933
+coverHeight: 326
+layout:
+  width: default
+  cover:
+    visible: true
+    size: full
+    mask: none
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # 👑 Equipe
@@ -38,9 +63,9 @@ O cargo de **gerente** tem muita relevância e sempre possui muitas responsabili
 #### Lista de Gerentes
 
 * <img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt="" data-size="line">  <mark style="color:blue;">**julgzin**</mark>**&#x20;(data de entrada: 15/10/2021)**
-* <img src="/broken/files/ZtFNyLVafVx4ZYbEblVL" alt="" data-size="line"> <mark style="color:blue;">**\_RezentXz**</mark>**&#x20;(data de entrada: 27/06/2025)**
+* <img src="../.gitbook/assets/_RezentXz .png" alt="" data-size="line"> <mark style="color:blue;">**\_RezentXz**</mark>**&#x20;(data de entrada: 27/06/2025)**
 * <img src="../.gitbook/assets/image (10) (1).png" alt="" data-size="line"> <mark style="color:blue;">**AndreLasOliveira**</mark> **(data de entrada: 26/10/2026)**
-* <img src="/broken/files/eiNTSUyQK1YJM6CPCOtw" alt="" data-size="line"> <mark style="color:blue;">**crashzada**</mark> **(data de entrada: 26/10/2026)**
+* <img src="../.gitbook/assets/crashzada.png" alt="" data-size="line"> <mark style="color:blue;">**crashzada**</mark> **(data de entrada: 26/10/2026)**
 
 ## <img src="../.gitbook/assets/image (18) (2).png" alt="" data-size="line"> <mark style="color:purple;">Desenvolvedor(a)</mark>
 
@@ -87,7 +112,7 @@ Manter e reparar equipamentos tecnológicos, orientar e coordenar o sistema de s
 * <img src="../.gitbook/assets/image (9) (1).png" alt="" data-size="line"> <mark style="color:red;">**Beazika\_**</mark>**&#x20;** **(data de entrada: 13/09/2022)**
 * <img src="../.gitbook/assets/image (1) (1) (1).png" alt="" data-size="line"> <mark style="color:red;">**ManoBrelson**</mark>**&#x20;(data de entrada: 11/06/2024)**
 * <img src="../.gitbook/assets/image (12) (1).png" alt="" data-size="line"> <mark style="color:red;">**uGuiKz**</mark>**&#x20;(data de entrada: 12/11/2025)**
-* <img src="/broken/files/1m778z5PI26m8Pumba4P" alt="" data-size="line"> <mark style="color:red;">**nicktryky**</mark>**&#x20;(data de entrada: 27/05/2026)**
+* <img src="../.gitbook/assets/nicktryky.png" alt="" data-size="line"> <mark style="color:red;">**nicktryky**</mark>**&#x20;(data de entrada: 27/05/2026)**
 * <img src="../.gitbook/assets/FelipinhoProMAX.png" alt="" data-size="line"> <mark style="color:red;">**Felipe\_13HD**</mark> **(data de entrada: 15/10/2026)**
 * <img src="https://raw.githubusercontent.com/Rede-Revo/Wiki-Revo/refs/heads/master/.gitbook/assets/image%20(11)%20(1).png" alt="" data-size="line"> <mark style="color:red;">**Andre12768**</mark> **(data de entrada: 06/12/2026)**
 
